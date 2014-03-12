@@ -33,7 +33,7 @@ Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require a
 Similar to above, but moves tests and samples to be within the SPL toolkit directory as:
 * `com.ibm.streamsx.abc` - SPL Toolkit directory
 * `.../samples` - Directory of samples
-* `.../tests` - Directory of tests
+* `.../etc/tests` - Directory of tests
 
 ### Pros:
 * Matches the current layout for samples recommended by the product
@@ -41,6 +41,6 @@ Similar to above, but moves tests and samples to be within the SPL toolkit direc
 
 ### Cons:
 * toolkits contain extras not needed for usage
-* Actually not possible with current spl compiler, as I understand it.  The compiler will try to build any spl files under test.  Did you mean etc/tests?
-* unclear why 2nd point in pros can't be handled with a zip containing all the dirs, especially given that git clone will get everything (toolkit, tests, samples).  
+* Actually not possible with current spl compiler, as I understand it.  The compiler will try to build any spl files under test.  Did you mean etc/tests? _Changed_.
+* unclear why 2nd point in pros can't be handled with a zip containing all the dirs, especially given that git clone will get everything (toolkit, tests, samples). _Note the comment about the user not caring about source code control systems, they just want to download the toolkit and build and test it. You can download linus packages (e.g. libpcap) as a tar, compile them and run tests, all without know what is being used for source control _
 
