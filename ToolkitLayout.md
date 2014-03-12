@@ -11,7 +11,7 @@ A SPL toolkit project in IBMStreams is expected to have a common layout like thi
 * `.../standard toolkit layout` - Expected layout for a SPL toolkit.
 * `.../doc` - Documentation created by SPL doc (optional, but recommended)
 * `samples` or `com.ibm.streamsx.abc.samples` Directory for samples using the toolkit. Samples are self-contained and do not depend on any other toolkits that need to be downloaded. Thus a sample in this directory depends on the toolkit and optionally toolkits shipped with IBM InfoSphere Streams.
-* `.../com.ibm.streamsx.abc.samplename` - A SPL toolkit with sample use of a feature of the com.ibm.streamsx.abc` toolkit (optional). Note a project may have multiple samples for the toolkit.
+* `.../com.ibm.streamsx.abc.samplename` - A SPL toolkit with sample use of a feature of the com.ibm.streamsx.abc` toolkit (optional). Note a project may have multiple samples in a single toolkit or multiple toolkits for the toolkit.
 * `tests` or `com.ibm.streamsx.abc.tests` - Directory of tests
 * `.../??' - Structure to be defined, may be SPL toolkits with test applications, JUnit tests etc.
 
