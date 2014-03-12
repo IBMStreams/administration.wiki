@@ -23,7 +23,7 @@ Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require a
 
 Similar to above, but moves tests and samples to be within the SPL toolkit directory as:
 * `com.ibm.streamsx.abc` - SPL Toolkit directory
-* `.../samples` - Directory of tests
+* `.../samples` - Directory of samples
 * `.../tests` - Directory of tests
 
 This:
