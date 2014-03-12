@@ -40,6 +40,7 @@ Similar to above, but moves tests and samples to be within the SPL toolkit direc
 
 ### Cons:
 * toolkits contain extras not needed for usage
+* Actually not possible with current spl compiler, as I understand it.  The compiler will try to build any spl files under test.  Did you mean etc/tests?
 * unclear why 2nd point in pros can't be handled with a zip containing all the dirs
 
 
