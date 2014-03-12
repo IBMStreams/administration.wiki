@@ -26,6 +26,7 @@ Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require a
 
 ### Cons:
 1. There is now a separation and people cant get it all in one package.
+1. com.ibm.streamsx.abc.test and com.ibm.streamsx.abc.samples look like toolkit names.  If they are toolkits, I think that is unnecessarily restrictive.  If they are not (eg, they have structure underneath them), then I think their names are misleading. 
 
 ## Proposal 2
 
@@ -41,6 +42,5 @@ Similar to above, but moves tests and samples to be within the SPL toolkit direc
 ### Cons:
 * toolkits contain extras not needed for usage
 * Actually not possible with current spl compiler, as I understand it.  The compiler will try to build any spl files under test.  Did you mean etc/tests?
-* unclear why 2nd point in pros can't be handled with a zip containing all the dirs
-
+* unclear why 2nd point in pros can't be handled with a zip containing all the dirs, especially given that git clone will get everything (toolkit, tests, samples).  
 
