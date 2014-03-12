@@ -19,6 +19,14 @@ Note each toolkit that may be distributed independently of the project, must con
 
 Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require additional toolkits are expected to be a project under IBMStreams/samples.
 
+### Pros:
+1. separates the samples from the toolkit.  Enables people to get either or both depending on what is required.  By moving the samples out of the toolkit it is simpler to create packaging where all the samples are in a samples directory for all toolkits.  
+2. provides a cleaner redistribution of the actual toolkit.  Consumers of the toolkit are not likely to want the tests (junits etc...). 
+3. simplfies the toolkit structure since there are no longer embedded toolkits within the toolkit.
+
+### Cons:
+1. There is now a separation and people cant get it all in one package.
+
 ## Proposal 2
 
 Similar to above, but moves tests and samples to be within the SPL toolkit directory as:
@@ -26,6 +34,12 @@ Similar to above, but moves tests and samples to be within the SPL toolkit direc
 * `.../samples` - Directory of samples
 * `.../tests` - Directory of tests
 
-This:
+### Pros:
 * Matches the current layout for samples recommended by the product
 * Allows a single toolkit to be downloaded and contain samples and tests. In some cases developers may want to run tests for an toolkit in their environment without having to use git, e.g. to test a toolkit with a different version of a shared library or jar. This is typical for open source downloads in Linux, where the code is downloaded as a package and can be built and tested as required, without interacting SCM.
+
+### Cons:
+* toolkits contain extras not needed for usage
+* unclear why 2nd point in pros can't be handled with a zip containing all the dirs
+
+
