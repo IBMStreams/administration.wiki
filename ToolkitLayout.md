@@ -29,7 +29,7 @@ Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require a
 1. com.ibm.streamsx.abc.test and com.ibm.streamsx.abc.samples look like toolkit names.  If they are toolkits, I think that is unnecessarily restrictive.  If they are not (eg, they have structure underneath them), then I think their names are misleading. 
 
 ## Proposal 1b
-Same layout as 1, except `com.ibm.streamsx.abc.test` and `com.ibm.streamsx.abc.samples` are replaced by `tests` and `samples` or `streamx.abc.test` and `streamx.abc.samples`, respectively. Underneath these directories, we wouldn't suggest a particular structure.
+Same layout as 1, except `com.ibm.streamsx.abc.test` and `com.ibm.streamsx.abc.samples` are replaced by `tests` and `samples` or `streamx.abc.test` and `streamx.abc.samples`, or `abc.test` and `abc.samples` respectively. Underneath these directories, we wouldn't suggest a particular structure. 
 
 ## Proposal 2
 
