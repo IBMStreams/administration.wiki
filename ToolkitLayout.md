@@ -6,7 +6,7 @@ A SPL toolkit project in IBMStreams is expected to have a common layout like thi
 * `README.md` - Project README file
 * `com.ibm.streamsx.abc` - SPL Toolkit directory
 * `.../LICENSE.md` - Project license file (duplicated here so that distributions of the toollkit maintain the license)
-* `.../com.ibm.streamsx.abc` - Top-level namespace (optional)
+* `.../com.ibm.streamsx.abc` - Top-level namespace (optional) **Why optional, using the default namespace will lead to name clashes**
 * `.../com.ibm.streamsx.abc.efg` - Sub-namespaces (optional), structure can be as deep as is required.
 * `.../standard toolkit layout` - Expected layout for a SPL toolkit.
 * `.../doc` - Documentation created by SPL doc (optional, but recommended)
