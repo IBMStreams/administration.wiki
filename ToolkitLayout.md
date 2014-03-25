@@ -31,6 +31,14 @@ Sample or demonstration use of the `com.ibm.streamsx.abc` toolkit that require a
 ## Proposal 1b
 Same layout as 1, except `com.ibm.streamsx.abc.test` and `com.ibm.streamsx.abc.samples` are replaced by `tests` and `samples` or `streamx.abc.test` and `streamx.abc.samples`, or `abc.test` and `abc.samples` respectively. Underneath these directories, we wouldn't suggest a particular structure. 
 
+Having a fixed name `samples` and `tests` seems a simpler approach, and maybe similar to a maven approach that benefits from a fixed layout.
+
+Would it be better to have a expected structure under `samples`, in that if they are samples, then they are SPL applications which are are single application toolkits, so it would be expected that the next level down would be a set of toolkits, e.g
+* `samples/feature1/<sample application toolkit>`
+* `samples/feature2/<sample application toolkit>`
+
+It should also be documented that the sample applications should use a namespace to avoid name clashes for the main composite across many toolkits, e.g. `com.ibm.streamsx.abc.sample.feature1`.
+
 ## Proposal 2
 
 Similar to above, but moves tests and samples to be within the SPL toolkit directory as:
@@ -46,4 +54,3 @@ Similar to above, but moves tests and samples to be within the SPL toolkit direc
 * toolkits contain extras not needed for usage
 * Actually not possible with current spl compiler, as I understand it.  The compiler will try to build any spl files under test.  Did you mean etc/tests? _Changed_.
 * unclear why 2nd point in pros can't be handled with a zip containing all the dirs, especially given that git clone will get everything (toolkit, tests, samples). _Note the comment about the user not caring about source code control systems, they just want to download the toolkit and build and test it. You can download linus packages (e.g. libpcap) as a tar, compile them and run tests, all without know what is being used for source control _
-
