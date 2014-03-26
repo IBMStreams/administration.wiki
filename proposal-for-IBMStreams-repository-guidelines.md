@@ -38,7 +38,7 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 Your repository should contain a directory at its top level that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
-As an example, lets assume that your toolkit repository name is `MyNewToolkit', and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create an SPL project named `com.ibm.streamsx.mynew` and place it in the 'root' directory of your repository, like this:
+As an example, lets assume that your toolkit repository name is `MyNewToolkit`, and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create an SPL project named `com.ibm.streamsx.mynew` and place it in the 'root' directory of your repository, like this:
 
 - the `com.ibm.streamsx.mynew` directory will contain an SPL project ............
 
