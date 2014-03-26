@@ -6,19 +6,19 @@ _Note: This page is a work in progress.  Comments, criticisms, additions, altern
 
 These guidelines use a few keywords to mean similar but distinct layers of organization.  To be clear, this is what we mean:
 
-- an IBMStreams __repository__ is the top level of organization for your source code -- the 'root' for your directories and files.  All of the IBMStreams repositories are listed in its 'table of contents' at https://github.com/IBMStreams/.  Some repositories contain a toolkit of SPL functions and operators that Streams developers can use when composing their own applications.  Other repositories contain a complete application that demonstrates how to solve a problem with Streams.  When other github developers clone your repository, everything in it will be copied to their machine, and github will keep track of changes between their copy and yours.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) and [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) are IBMStreams repositories.
+- an IBMStreams __repository__ is the top level of organization for your source code -- the 'root' for your directories and files.  All of the IBMStreams repositories are listed in its 'table of contents' at https://github.com/IBMStreams/.  Some repositories contain a toolkit of SPL functions and operators that Streams developers can use when composing their own applications.  Other repositories contain a complete Streams application that demonstrates how to solve a problem.  When other github developers clone your repository, everything in it will be copied to their machine, and github will keep track of changes between their copy and yours.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) and [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) are IBMStreams repositories.
 
 - a Streams __toolkit__ is a repository containing source code for a collection of related SPL types, functions, operators, and documentation that Streams developers can use when composing their applications.  You should place all of that source code in one SPL project, and place that project in the 'root' of your repository.  Your toolkit may also have projects containing sample applications, test data, or other types of source code.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) is a toolkit repository.
 
 - a Streams __demo__ is a repository containing source code for a complete application that demonstrates how to solve a problem with Streams.  Your demo repository should contain at least one SPL project, and may have many more.  It may also contain other projects containing C/C++ source code, Java source code, documentation, and data needed to complete the demo.  Your demo may depend upon one or more Streams toolkits that users must obtain and install separately.  For example, [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) is a demo repository.
 
-- an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, or Java source code.  Your repository can contain many projects of different types.  All of your projects should be located in the top level of your repository, that is, at its 'root'.  When Streams developers download a ZIP package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.networkpacket](https://github.com/IBMStreams/NetworkPacketToolkit/com.ibm.streamsx.networkpacket) is an SPL project.
+- an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, or Java source code.  Your repository can contain many projects of different types.  All of your projects should be located in the top level of your repository, that is, at its 'root'.  When Streams developers download a distribution package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.networkpacket](https://github.com/IBMStreams/NetworkPacketToolkit/com.ibm.streamsx.networkpacket) is an SPL project.
 
 - an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  For example, we chose the namespaces `com.ibm.streamsx.networkpacket` and `com.ibm.streamsx.linuxshell` for toolkits developed by the IBM corporation.
 
 ### naming your repository
 
-The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the URL of the ZIP package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
+The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the URL of the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
 For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit/>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
 
@@ -36,25 +36,25 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 ### naming your directories and files
 
-Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
+Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  You will want to use the [Eclipse Git tool EGit](https://wiki.eclipse.org/EGit/User_Guide) to do this; please see the instructions for adding EGit to Streams Studio on ... some other page in this wiki ...
 
-As an example, lets assume that your toolkit repository name is `MyNewToolkit`, and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create your SPL project in a directory named `com.ibm.streamsx.mynew` and place it in the 'root' of your repository.  That directory would contain at least these files and subdirectories:
+As an example, lets assume that you want to create a toolkit repository named `MyNewToolkit` containing an operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew` and placing its directory in the 'root' of your repository.  That directory would contain at least these files and subdirectories:
 
-- the `com.ibm.streamsx.mynew` directory, containing the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
+- the `com.ibm.streamsx.mynew` directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
 
-- the `com.ibm.streamsx.mynew/.project` file, created automatically by Eclipse, which identifies the directory as an SPL project.
+- the `com.ibm.streamsx.mynew/.project` file, created automatically by Eclipse, which identifies the directory as an Eclipse project containing SPL source code.
 
-- the `com.ibm.streamsx.mynew/info.xml` file will contain ............
+- the `com.ibm.streamsx.mynew/info.xml` file, created automatically by Streams Studio, which identifies the SPL types, functions, and operators in your toolkit.
 
-- the `com.ibm.streamsx.mynew/LICENSE.md` file will contain ............
+- the `com.ibm.streamsx.mynew/LICENSE.md`, a copy of the `LICENSE.md` file in the 'root' directory of your repository.  You should copy the license file into each project in your repository so that Eclipse will import it into your users' workspaces along with your source code.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` subdirectory will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` subdirectory, created automatically by Streams Studio when you create the namespace `com.ibm.streamsx.mynew`, which will contain the source code for your toolkit's types, functions, and operators.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator` subdirectory will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator` subdirectory, created automatically by Streams Studio when you create the `MyNewOperator` operator, which will contain the source code for the operator.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml` file will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml` file, created automatically by Streams Studio when you create the `MyNewOperator` operator, which describes the operator's input and output ports, parameters, window options, and library dependencies.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for your toolkit's documentation.
 
 Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, but it will also contain also lots of others.
 
