@@ -2,7 +2,11 @@ When you create a new repository in https://github.com/IBMStreams/, you are crea
 
 ### some terminology used in these guidelines
 
-- 'github' repository
+These guidelines use a few keywords to mean similar but distinct layers of organization.  To be clear, this is what we mean:
+
+- a "__repository__" is what 
+
+
 - Streams Studio project
 - SPL toolkit directory
 
@@ -10,6 +14,6 @@ When you create a new repository in https://github.com/IBMStreams/, you are crea
 
 ### these top-level files are required
 
-## naming your top-level directories
+### naming your top-level directories
 
 
