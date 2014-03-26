@@ -18,15 +18,21 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 ### naming your repository
 
-The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will also be used in the URL for all of the directories and files in your repositories, and in the name of the ZIP package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
+The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the URL of the ZIP package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
-For example, a toolkit of operators for parsing network packets is in the repository named `StreamsNetworkPacketToolkit` at <https://github.com/IBMStreams/StreamsNetworkPacketToolkit/>. Streams developers can download the toolkit from <https://github.com/IBMStreams/StreamsNetworkPacketToolkit/archive/master.zip>.  
+For example, a toolkit of operators for parsing network packets is in the repository named `StreamsNetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/StreamsNetworkPacketToolkit/>. Streams developers can download the toolkit from <https://github.com/IBMStreams/StreamsNetworkPacketToolkit/archive/master.zip>.  
 
-For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `StreamsNetworkTrafficDemo` at <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/>. Streams developers can download the demo from <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/archive/master.zip>.
-
-
+For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `StreamsNetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/>. Streams developers can download the demo from <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/archive/master.zip>.
 
 ### these top-level files are required
+
+Your repository should contain these files at its top level, that is, in its 'root' directory:
+
+- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be formatted according to its 'markdown' and displayed on the front page of your repository at its root URL.  This file will be created automatically when the IBMStreams administators create your repository, but it will contain only some skeletal text.  You should replace that text in with all of the details Streams developers will need.
+
+- The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  This file will be created automatically when the IBMStreams administrators create your repository, and you should not alter it.
+
+- the __.gitignore__ file specifies files and directories that should not be uploaded to IBMStreams when you or other Streams developers synchronize a clone of your repository with the master at <https://github.com/IBMStreams/>.  This file will be created automatically when the IBMStreams administrators create your repository, and will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add them here.
 
 ### naming your top-level directories
 
