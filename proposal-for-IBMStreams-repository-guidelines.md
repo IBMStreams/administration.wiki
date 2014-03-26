@@ -24,7 +24,7 @@ For example, a toolkit of operators for parsing network packets is in the reposi
 
 For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `StreamsNetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/>. Streams developers can download the demo from <https://github.com/IBMStreams/StreamsNetworkTrafficDemo/archive/master.zip>.
 
-### these top-level files are required
+### these top-level repository files are required
 
 Your repository should contain these files at its top level, that is, in its 'root' directory:
 
@@ -32,7 +32,7 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 - The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  This file will be created automatically when the IBMStreams administrators create your repository, and you should not alter it.
 
-- the __.gitignore__ file specifies files and directories that should not be uploaded to IBMStreams when you or other Streams developers synchronize a clone of your repository with the master at <https://github.com/IBMStreams/>.  This file will be created automatically when the IBMStreams administrators create your repository, and will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add them here.
+- the __.gitignore__ file specifies files and directories that should not be uploaded to your repository when you or other Streams developers synchronize a clone with the master or branch.  This file will be created automatically when the IBMStreams administrators create your repository, and will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add them here.
 
 ### naming your top-level directories
 
