@@ -18,6 +18,11 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 ### naming your repository
 
+The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will also be used in the URL for all of the directories and files in your repositories, and in the name of the ZIP package that Streams developers download into Streams Studio.  
+
+We suggest that you give your repository a descriptive name that reads the way you will talk about it.  For example, the repository that contains a toolkit of operators for parsing network packets is named `StreamsNetworkPacketToolkit`, and the repository that uses that toolkit to demonstrate network traffic monitoring is named `StreamsNetworkTrafficDemo`.
+
+
 ### these top-level files are required
 
 ### naming your top-level directories
