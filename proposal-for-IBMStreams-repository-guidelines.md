@@ -1,6 +1,6 @@
 When you create a new repository in https://github.com/IBMStreams/, you are creating a place where you can share source code for IBM InfoSphere Streams with other developers.  To help others find your source code, and find their way around inside it, we suggest some guidelines here for naming and organizing your files and directories.
 
-_Note: This page is a work in progress.  Comments, criticisms, alternatives, and discussion are all welcome._
+_Note: This page is a work in progress.  Comments, criticisms, additions, alternatives, and discussion are all welcome._
 
 ### some terminology used in these guidelines
 
@@ -14,7 +14,7 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 - an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, or Java source code.  Your repository can contain many projects of different types.  All of your projects should be located in the top level of your repository, that is, at its 'root'.  When Streams developers download a ZIP package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.networkpacket](https://github.com/IBMStreams/NetworkPacketToolkit/com.ibm.streamsx.networkpacket) is an SPL project.
 
-- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  IBMStreams follows the Java convention of hierarchical namespaces.  For example, `com.ibm.streamsx.networkpacket` is an IBMStreams namespace.
+- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  For example, we use namespaces like `com.ibm.streamsx.networkpacket` and `com.ibm.streamsx.linuxshell` for toolkits developed by the IBM corporation.
 
 ### naming your repository
 
@@ -24,7 +24,7 @@ For example, a toolkit of operators for parsing network packets is in the reposi
 
 For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/NetworkTrafficDemo/>. Streams developers can download the demo from the URL <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
 
-### these top-level repository files are required
+### these top-level files are required
 
 Your repository should contain these files at its top level, that is, in its 'root' directory:
 
@@ -36,7 +36,7 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 ### naming your directories and files
 
-Your repository should contain a directory at its top level that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
+Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
 As an example, lets assume that your toolkit repository name is `MyNewToolkit`, and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create an SPL project named `com.ibm.streamsx.mynew` and place it in the 'root' directory of your repository, like this:
 
