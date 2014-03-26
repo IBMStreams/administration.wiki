@@ -18,7 +18,7 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 ### naming your repository
 
-The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the URL of the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
+The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
 For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit/>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
 
