@@ -14,7 +14,7 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 - an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, or Java source code.  Your repository can contain many projects of different types.  All of your projects should be located in the top level of your repository, that is, at its 'root'.  When Streams developers download a ZIP package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.networkpacket](https://github.com/IBMStreams/NetworkPacketToolkit/com.ibm.streamsx.networkpacket) is an SPL project.
 
-- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  For example, we use namespaces like `com.ibm.streamsx.networkpacket` and `com.ibm.streamsx.linuxshell` for toolkits developed by the IBM corporation.
+- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  For example, we chose the namespaces `com.ibm.streamsx.networkpacket` and `com.ibm.streamsx.linuxshell` for toolkits developed by the IBM corporation.
 
 ### naming your repository
 
@@ -38,22 +38,35 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
-As an example, lets assume that your toolkit repository name is `MyNewToolkit`, and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create an SPL project named `com.ibm.streamsx.mynew` and place it in the 'root' directory of your repository, like this:
+As an example, lets assume that your toolkit repository name is `MyNewToolkit`, and it contains an SPL operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you create your SPL project in a directory named `com.ibm.streamsx.mynew` and place it in the 'root' of your repository.  That directory would contain at least these files and subdirectories:
 
-- the `com.ibm.streamsx.mynew` directory will contain an SPL project ............
+- the `com.ibm.streamsx.mynew` directory, containing the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
 
-- the `com.ibm.streamsx.mynew/.project` file will contain............
+- the `com.ibm.streamsx.mynew/.project` file, created automatically by Eclipse, which identifies the directory as an SPL project.
 
 - the `com.ibm.streamsx.mynew/info.xml` file will contain ............
 
 - the `com.ibm.streamsx.mynew/LICENSE.md` file will contain ............
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` directory will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` subdirectory will contain ............
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator` directory will contain ............
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator` subdirectory will contain ............
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml` file will contain ............
 
-(Please note that this example is incomplete; any SPL project will contain lots of other directories and files.)
+- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory will contain ............
 
+Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, but it will also contain also lots of others.
+
+
+
+
+
+#### a word about version numbers 
+
+_to be done_ ..........
+
+### instructions for adding Eclipse Git support to Streams Studio
+
+_to be done_ ...............
 
