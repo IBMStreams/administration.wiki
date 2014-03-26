@@ -14,7 +14,7 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 - an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, or Java source code.  Your repository can contain many projects of different types.  All of your projects should be located in the top level of your repository, that is, at its 'root'.  When Streams developers download a ZIP package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, https://github.com/IBMStreams/yyyyyy/com.ibm.streamsx.zzzzzz is an SPL project.
 
-- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  IBMStreams follows the Java convention of hierarchical namespaces.  For example, `com.ibm.streamsx.zzzzzz` is an IBMStreams namespace.
+- an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  IBMStreams follows the Java convention of hierarchical namespaces.  For example, <com.ibm.streamsx.zzzzzz> is an IBMStreams namespace.
 
 ### naming your repository
 
