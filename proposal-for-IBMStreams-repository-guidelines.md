@@ -34,7 +34,7 @@ Your repository should contain these files at its top level, that is, in its 'ro
 
 - the __.gitignore__ file specifies files and directories that should not be uploaded to your repository when you or other Streams developers synchronize a clone with the master or branch.  This file will be created automatically when the IBMStreams administrators create your repository, and will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add them here.
 
-### naming your directories and files
+### naming toolkit directories and files
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  You will want to use the [Eclipse Git tool EGit](https://wiki.eclipse.org/EGit/User_Guide) to do this; please see the instructions for adding EGit to Streams Studio on ... some other page in this wiki ...
 
@@ -58,15 +58,19 @@ As an example, lets assume that you want to create a toolkit repository named `M
 
 Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
 
+### sample applications
 
+_to be done_ .................
 
+### demo applications
 
+_to be done_ ..............
 
 #### a word about version numbers 
 
 _to be done_ ..........
 
-### instructions for adding Eclipse Git support to Streams Studio
+### instructions for using the Eclipse Git tool with Streams Studio
 
-_to be done_ ...............
+_to be done, but in another page_ ...............
 
