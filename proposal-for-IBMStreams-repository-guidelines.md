@@ -54,8 +54,6 @@ As an example, lets assume that your toolkit repository name is `MyNewToolkit`, 
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml` file will contain ............
 
-
-
-
+(Please note that this example is incomplete; any SPL project will contain lots of other directories and files.)
 
 
