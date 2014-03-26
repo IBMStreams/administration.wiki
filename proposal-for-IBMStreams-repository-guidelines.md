@@ -56,7 +56,7 @@ As an example, lets assume that you want to create a toolkit repository named `M
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for your toolkit's documentation.
 
-Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, but it will also contain also lots of others.
+Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
 
 
 
