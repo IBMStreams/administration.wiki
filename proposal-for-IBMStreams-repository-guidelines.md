@@ -26,17 +26,28 @@ For another example, an application that uses the toolkit to demonstrate network
 
 ### these top-level files are required
 
-Your repository should contain these files at its top level, that is, in its 'root' directory:
+When the IBMStreams administrators will create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
 
-- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be formatted according to its 'markdown' and displayed on the front page of your repository at its root URL.  This file will be created automatically when the IBMStreams administators create your repository, but it will contain only some skeletal text.  You should replace that text in with all of the details Streams developers will need.
+- The __LICENSE__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
-- The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  This file will be created automatically when the IBMStreams administrators create your repository, and you should not alter it.
+- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the front page of your repository at its root URL.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
 
-- the __.gitignore__ file specifies files and directories that should not be uploaded to your repository when you or other Streams developers synchronize a clone with the master or branch.  This file will be created automatically when the IBMStreams administrators create your repository, and will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add them here.
+- the __.gitignore__ file specifies files and directories that should not be uploaded to your repository when you or other Streams developers synchronize a clone with the master or branch.  Initially, it will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add their names here.
+
+You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this.  There are instructions for adding EGit to Streams Studio on ... another page in this wiki ...
+
+After cloning your new repository, you will see these files in the 'Git Repositories' view of Eclipse:
+
+...........................
+
+
+
+
+
 
 ### naming directories and files in toolkit repositories
 
-Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  You will want to use the [Eclipse Git tool EGit](https://wiki.eclipse.org/EGit/User_Guide) to do this; please see the instructions for adding EGit to Streams Studio on ... some other page in this wiki ...
+Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
 As an example, lets assume that you want to create a toolkit repository named `MyNewToolkit` containing an operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew` and placing its directory in the 'root' of your repository.  That directory would contain at least these files and subdirectories:
 
