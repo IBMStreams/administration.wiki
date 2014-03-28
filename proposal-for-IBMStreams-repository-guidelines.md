@@ -98,11 +98,21 @@ Then, in the 'Configure Git Repository' dialog, select your repository in the 'R
 
 When you click 'Finish' in this dialog, Eclipse will move your project's files from your Eclipse workspace directory (the 'Current Location' in the dialog) to your cloned repository directory (the 'Target Location' in the dialog).  You won't notice this move in the 'Project Explorer' view, but you will when you look at your directories with a Linux file explorer such as Nautilus.
 
-Now develop your new operator.  As you add more files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine. Eclipse will add small 'question marks' to their icons in the 'Project Explorer' view to remind you that they have not yet been pushed from your cloned repository back to IBMStreams, like this:
+Now develop your new operator.  As you add more files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine. Eclipse will add small 'question marks' to their icons in the 'Project Explorer' view to remind you that they have not yet been committed your cloned repository, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2553279/8fa44876-b6a3-11e3-85e5-a1c3f58fdcea.png)
 
-You can push new and changed files from the cloned repository on your machine back to IBMStreams at any time, using the .......................
+You can commit your new and changed directories and files to your cloned repository by clicking 'Team -> Commit...' on the pop-up menu in the 'Project Explorer' view, like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2555521/a31fd312-b6c0-11e3-9267-98ddd242bbb4.png)
+
+You can then push the changes you have committed to the cloned repository on your machine back to IBMStreams at any time, using the ... button in the 'Git Repositories' view, like this:
+
+... screenshot here ...
+
+when you are collaborating with other developers, you can pull their changes from IBMStreams down to the cloned repository on your machine with the ... button in the 'Git Repositories' view, like this:
+
+... another screenshot here ...
 
 ***
 
