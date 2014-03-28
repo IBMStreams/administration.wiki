@@ -90,11 +90,18 @@ Then, in the 'Configure Git Repository' dialog, select your repository in the 'R
 
 When you click 'Finish' in this dialog, Eclipse will move your project's files from your Eclipse workspace directory (the 'Current Location' in the dialog) to your cloned repository directory (the 'Target Location' in the dialog).  You won't notice this move in the 'Project Explorer' view, but you will when you look at your directories with a Linux file explorer such as Nautilus.
 
-Now develop your new operator.  As you add files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine (not in the Eclipse workspace directory).  You can push them from there to your repository on IBMStreams at any time, using the .......................
+Now develop your new operator.  As you add more files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine (not in the Eclipse workspace directory). Eclipse will add small 'question marks' to their icons in the 'Project Explorer' view, to remind you that they have not yet been pushed from your cloned repository back to your IBMStreams master repository (at <https://github.com/ejpring/MyNewToolkit>), like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2553279/8fa44876-b6a3-11e3-85e5-a1c3f58fdcea.png)
+
+You can push new and changed files from the cloned repository on your machine to your IBMStreams master repository at any time, using the .......................
+
 
 ### sample applications
 
-As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................ ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
+As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................
+
+ ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
 
 ### demo repositories
 
