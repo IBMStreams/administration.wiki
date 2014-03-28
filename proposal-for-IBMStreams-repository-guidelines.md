@@ -78,6 +78,16 @@ You will see these files and directories (and many more) in the 'Project Explore
 
 Please note that our example is not complete.  Your SPL project will contain lots of other subdirectories and files.
 
+When you want to add your new project to your repository, right-click it in the 'Project Explorer' view, select 'Team -> Share Project...', like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2551458/f5053dde-b68e-11e3-9aac-381ad527cf79.png)
+
+Then, in the 'Configure Git Repository' dialog, select your repository in the 'Repository' field, like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2551416/77998198-b68e-11e3-909d-473e7bffb703.png)
+
+When you click 'Finish' in this dialog, Eclipse will move your project's directory from your workspace directory (the 'Current Location' in the dialog) to your clone of the repository (the 'Target Location' in the dialog).  You won't notice this move in the 'Project Explorer' view of Eclipse, but you will when you look at your directories with some other Linux file explorer, such as Nautilus.
+
 ### sample applications
 
 As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................ ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
