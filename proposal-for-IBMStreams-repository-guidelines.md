@@ -106,7 +106,9 @@ You can commit your new directories and files to your cloned repository by click
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2555521/a31fd312-b6c0-11e3-9267-98ddd242bbb4.png)
 
-As you develop your operator, Eclipse will remind you of uncommitted changes by adding 'greater than' symbols to their icons.  
+As you develop your operator, Eclipse will remind you of uncommitted changes by adding 'greater than' symbols to their icons, like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2556246/ec38ecce-b6ce-11e3-87a4-5fafe48334f3.png)
 
 Eventually, you will want to push the changes you have committed to the cloned repository on your machine back up to IBMStreams.  You can do this by clicking 'Team -> Push to Upstream' on the pop-up menu in the 'Project Explorer' view, like this:
 
