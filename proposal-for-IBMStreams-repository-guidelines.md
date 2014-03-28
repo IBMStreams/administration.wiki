@@ -74,7 +74,7 @@ Continuing our example, lets assume that you want to create a new operator named
 
 You will see these files and directories in the 'Project Explorer' view of Eclipse, like this:
 
-![image](https://cloud.githubusercontent.com/assets/4257805/2550428/fdaa45e4-b682-11e3-90c2-f1574414d083.png)
+![image](https://cloud.githubusercontent.com/assets/4257805/2550778/f7cbda8a-b686-11e3-8a25-cf750cc12f81.png)
 
 Please note that our example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
 
