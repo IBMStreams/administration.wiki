@@ -116,7 +116,9 @@ Later, when you are collaborating with other developers, you can pull their chan
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556183/2e0de53e-b6cd-11e3-8139-fdd7850d4371.png)
 
-You'll find more than you ever wanted to know about 'git' and 'EGit'.....
+You'll find more than you ever wanted to know about the Eclipse EGit tool in the [EGit User's Guide](https://wiki.eclipse.org/EGit/User_Guide) and [EGit Tutorial](http://www.vogella.com/tutorials/EclipseGit/article.html).  For details on 'git' itself, dive into the [Pro Git book](http://git-scm.com/book).
+
+
 ***
 
 ### sample applications
