@@ -54,7 +54,7 @@ After cloning your repository into Streams Studio, you will see the required fil
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
-Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`, the same as your namespace, for your new operator.  After creating your namespace and operator, your project will contain these files and subdirectories:
+Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`, the same as your namespace, for your new operator.  After creating your namespace and operator, your project should contain these files and subdirectories:
 
 - the `com.ibm.streamsx.mynew` directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
 
