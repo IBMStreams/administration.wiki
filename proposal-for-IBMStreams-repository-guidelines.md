@@ -36,7 +36,7 @@ When the IBMStreams administrators will create a new repository for you, it will
 
 You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this.  There are instructions for adding EGit to Streams Studio on ... another page in this wiki ...
 
-After cloning your new repository, you will see these files in the 'Git Repositories' view of Eclipse:
+As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit` with a URL of `ssh://git@github.com:IBMStreams/MyNewToolkit.git`.  After cloning your repository into Streams Studio, you will see the required files in the 'Git Repositories' view of Eclipse, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
@@ -44,7 +44,7 @@ After cloning your new repository, you will see these files in the 'Git Reposito
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
-As an example, lets assume that you want to create a toolkit repository named `MyNewToolkit` containing an operator named `MyNewOperator` in the namespace `com.ibm.streamsx.mynew`.  In that case, we would suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew` and placing its directory in the 'root' of your repository.  That directory would contain at least these files and subdirectories:
+Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we would suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`.  Your project would contain at least these files and subdirectories:
 
 - the `com.ibm.streamsx.mynew` directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
 
@@ -52,7 +52,7 @@ As an example, lets assume that you want to create a toolkit repository named `M
 
 - the `com.ibm.streamsx.mynew/info.xml` file, created automatically by Streams Studio, which identifies the SPL types, functions, and operators in your toolkit.
 
-- the `com.ibm.streamsx.mynew/LICENSE.md`, a copy of the `LICENSE.md` file in the 'root' directory of your repository.  You should copy the license file into each project in your repository so that Eclipse will import it into your users' workspaces along with your source code.
+- the `com.ibm.streamsx.mynew/LICENSE`, a copy of the `LICENSE` file from the 'root' directory of your repository.  You should copy the license file into each project you create.  It will then be imported into your users' workspaces, along with your source code,.
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` subdirectory, created automatically by Streams Studio when you create the namespace `com.ibm.streamsx.mynew`, which will contain the source code for your toolkit's types, functions, and operators.
 
