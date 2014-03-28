@@ -26,7 +26,7 @@ For another example, an application that uses the toolkit to demonstrate network
 
 ### these top-level files are required
 
-When the IBMStreams administrators will create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
+When the IBMStreams administrators create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
 
 - The __LICENSE__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
