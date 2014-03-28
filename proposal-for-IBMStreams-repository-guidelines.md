@@ -1,4 +1,4 @@
-When you create a new repository in https://github.com/IBMStreams/, you are creating a place where you can share source code for IBM InfoSphere Streams with other developers.  To help others find your source code, and find their way around inside it, we suggest some guidelines here for naming and organizing your files and directories.
+When you create a new repository in <https://github.com/IBMStreams>, you are creating a place where you can share source code for IBM InfoSphere Streams with other developers.  To help others find your source code, and find their way around inside it, we suggest some guidelines here for naming and organizing your files and directories.
 
 _Note: This page is a work in progress.  Comments, criticisms, additions, and alternatives are all welcome.  Please [contribute to the discussion](../issues/4)._
 
@@ -8,7 +8,7 @@ _Note: This page is a work in progress.  Comments, criticisms, additions, and al
 
 These guidelines use a few keywords to mean similar but distinct layers of organization.  To be clear, this is what we mean:
 
-- an IBMStreams __repository__ is the top level of organization for your source code -- the 'root' for your directories and files.  All of the IBMStreams repositories are listed in its 'table of contents' at https://github.com/IBMStreams/.  Some repositories contain a toolkit of SPL functions and operators that Streams developers can use when composing their own applications.  Other repositories contain a complete Streams application that demonstrates how to solve a problem.  When other github developers clone your repository, everything in it will be copied to their machine, and github will keep track of changes between their copy and yours.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) and [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) are IBMStreams repositories.
+- an IBMStreams __repository__ is the top level of organization for your source code -- the 'root' for your directories and files.  All of the IBMStreams repositories are listed in its 'table of contents' at <https://github.com/IBMStreams>.  Some repositories contain a toolkit of SPL functions and operators that Streams developers can use when composing their own applications.  Other repositories contain a complete Streams application that demonstrates how to solve a problem.  When other github developers clone your repository, everything in it will be copied to their machine, and github will keep track of changes between their copy and yours.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) and [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) are IBMStreams repositories.
 
 - a Streams __toolkit__ is a repository containing source code for a collection of related SPL types, functions, operators, and documentation that Streams developers can use when composing their applications.  You should place all of that source code in one SPL project, and place that project in the 'root' of your repository.  Your toolkit may also have projects containing sample applications, test data, or other types of source code.  For example, [NetworkPacketToolkit](https://github.com/IBMStreams/NetworkPacketToolkit) is a toolkit repository.
 
@@ -22,11 +22,11 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 ### naming your repository
 
-The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
+The name of your repository will appear in the IBMStreams 'table of contents' at <https://github.com/IBMStreams>.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
-For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit/>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
+For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
 
-For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/NetworkTrafficDemo/>. Streams developers can download the demo from the URL <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
+For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/NetworkTrafficDemo>. Streams developers can download the demo from the URL <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
 
 ***
 
@@ -56,7 +56,7 @@ After cloning your repository into Streams Studio, you will see the required fil
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
-This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', you might want to look at https://help.github.com/articles/markdown-basics beforehand.  If you are familiar standard 'markdown', and want to know about the dialect used by 'github.com', look at https://help.github.com/articles/github-flavored-markdown instead.
+This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', [skim the basics](https://help.github.com/articles/markdown-basics) first.  If you are, [review the dialect](ttps://help.github.com/articles/github-flavored-markdown) used here.
 
 ***
 
