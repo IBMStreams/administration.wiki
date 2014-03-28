@@ -72,11 +72,11 @@ Continuing our example, lets assume that you want to create a new operator named
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for your toolkit's documentation.
 
-You will see these files and directories in the 'Project Explorer' view of Eclipse, like this:
+You will see these files and directories (and many more) in the 'Project Explorer' view of Eclipse, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550778/f7cbda8a-b686-11e3-8a25-cf750cc12f81.png)
 
-Please note that our example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
+Please note that our example is not complete.  Your SPL project will contain lots of other subdirectories and files.
 
 ### sample applications
 
