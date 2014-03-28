@@ -2,6 +2,8 @@ When you create a new repository in https://github.com/IBMStreams/, you are crea
 
 _Note: This page is a work in progress.  Comments, criticisms, additions, alternatives, and discussion are all welcome._
 
+***
+
 ### some terminology used in these guidelines
 
 These guidelines use a few keywords to mean similar but distinct layers of organization.  To be clear, this is what we mean:
