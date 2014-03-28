@@ -30,15 +30,15 @@ When the IBMStreams administrators create a new repository for you, it will be e
 
 - The __LICENSE__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
-- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the front page of your repository at its root URL.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
+- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the home page of your repository at its root URL.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
 
 - the __.gitignore__ file specifies files and directories that should not be uploaded to your repository when you or other Streams developers synchronize a clone with the master or branch.  Initially, it will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add their names here.
 
-You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this.  There are instructions for adding EGit to Streams Studio on ... _another page in this wiki that I haven't written yet_ ...
+You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  There are instructions for adding EGit to Streams Studio on ... _another page in this wiki that I haven't written yet_ ...
 
-As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new nearly-empty repository's home page at <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
+As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new repository's home page at its 'root URL' <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
 
-To clone your new repository into Streams Studio, first copy its clone URL by clicking this button on your repository's home page:
+To clone your new repository into Streams Studio, first copy its 'clone URL' by clicking this button on your repository's home page:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550190/7f6fc692-b680-11e3-9239-24f2d6db7213.png)
 
