@@ -50,6 +50,8 @@ After cloning your repository into Streams Studio, you will see the required fil
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
+This would be a good time to edit the README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', you might want to look at https://help.github.com/articles/markdown-basics beforehand.  If you are familiar standard 'markdown', and want to know about the dialect used by 'github.com', look at https://help.github.com/articles/markdown-basics instead.
+
 ### naming directories and files in toolkit repositories
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
