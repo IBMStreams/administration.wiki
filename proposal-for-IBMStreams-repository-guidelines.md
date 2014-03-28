@@ -38,12 +38,7 @@ You will want to immediately 'clone' your new repository, that is, make a copy o
 
 After cloning your new repository, you will see these files in the 'Git Repositories' view of Eclipse:
 
-...........................
-
-
-
-
-
+![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
 ### naming directories and files in toolkit repositories
 
