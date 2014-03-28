@@ -62,7 +62,7 @@ Please note that this example is very incomplete.  Your SPL project will contain
 
 ### sample applications
 
-As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................
+As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................ ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
 
 ### demo repositories
 
