@@ -56,7 +56,7 @@ After cloning your repository into Streams Studio, you will see the required fil
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
-This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', [skim the basics](https://help.github.com/articles/markdown-basics) first.  If you are, [review the dialect](ttps://help.github.com/articles/github-flavored-markdown) used here.
+This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', [skim the basics](https://help.github.com/articles/markdown-basics) first.  If you are, [review the dialect](https://help.github.com/articles/github-flavored-markdown) used here.
 
 ***
 
