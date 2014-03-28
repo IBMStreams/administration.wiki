@@ -36,7 +36,17 @@ When the IBMStreams administrators will create a new repository for you, it will
 
 You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this.  There are instructions for adding EGit to Streams Studio on ... another page in this wiki ...
 
-As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit` with a URL of `ssh://git@github.com:IBMStreams/MyNewToolkit.git`.  After cloning your repository into Streams Studio, you will see the required files in the 'Git Repositories' view of Eclipse, like this:
+As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new nearly-empty repository's home page at <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
+
+To clone your new repository into Streams Studio, first copy its clone URL by clicking this button on your repository's home page:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2550190/7f6fc692-b680-11e3-9239-24f2d6db7213.png)
+
+Then clone your repository into Streams Studio by clicking this button in the 'Git Repositories' view of Eclipse:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2550201/90e656b6-b680-11e3-90b6-51a6a0ed283b.png)
+
+After cloning your repository into Streams Studio, you will see the required files in the 'Git Repositories' view of Eclipse, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
