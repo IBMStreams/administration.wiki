@@ -1,6 +1,6 @@
 When you create a new repository in https://github.com/IBMStreams/, you are creating a place where you can share source code for IBM InfoSphere Streams with other developers.  To help others find your source code, and find their way around inside it, we suggest some guidelines here for naming and organizing your files and directories.
 
-_Note: This page is a work in progress.  Comments, criticisms, additions, alternatives, and discussion are all welcome._
+_Note: This page is a work in progress.  Comments, criticisms, additions, and alternatives are all welcome.  Please [contribute to the discussion](../issues/4)._
 
 ***
 
