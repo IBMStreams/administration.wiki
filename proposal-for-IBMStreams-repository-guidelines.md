@@ -78,9 +78,9 @@ You will see these files and directories (and many more) in the 'Project Explore
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550778/f7cbda8a-b686-11e3-8a25-cf750cc12f81.png)
 
-Please note that our example is not complete.  Your SPL project will contain lots of other subdirectories and files.
+(Please note that our example is not complete.  Your SPL project will contain lots of other subdirectories and files.)
 
-When you want to add your new project to the repository, right-click it in the 'Project Explorer' view, select 'Team -> Share Project...', like this:
+To add your new project to the repository, right-click it in the 'Project Explorer' view, select 'Team -> Share Project...', like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2552868/d3a0a10a-b69e-11e3-9281-2d9ac5b5e1fa.png)
 
@@ -89,6 +89,8 @@ Then, in the 'Configure Git Repository' dialog, select your repository in the 'R
 ![image](https://cloud.githubusercontent.com/assets/4257805/2551416/77998198-b68e-11e3-909d-473e7bffb703.png)
 
 When you click 'Finish' in this dialog, Eclipse will move your project's files from your Eclipse workspace directory (the 'Current Location' in the dialog) to your cloned repository directory (the 'Target Location' in the dialog).  You won't notice this move in the 'Project Explorer' view, but you will when you look at your directories with a Linux file explorer such as Nautilus.
+
+Now develop your new operator.  As you add files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine (not in the Eclipse workspace directory).  You can push them from there to your repository on IBMStreams at any time, using the .......................
 
 ### sample applications
 
