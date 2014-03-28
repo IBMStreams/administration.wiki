@@ -16,6 +16,8 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 - an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  For example, we chose the namespaces `com.ibm.streamsx.networkpacket` and `com.ibm.streamsx.linuxshell` for toolkits developed by the IBM corporation.
 
+***
+
 ### naming your repository
 
 The name of your repository will appear in the IBMStreams 'table of contents' at https://github.com/IBMStreams/.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
@@ -23,6 +25,8 @@ The name of your repository will appear in the IBMStreams 'table of contents' at
 For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit/>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
 
 For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/NetworkTrafficDemo/>. Streams developers can download the demo from the URL <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
+
+***
 
 ### these top-level files are required
 
@@ -51,6 +55,8 @@ After cloning your repository into Streams Studio, you will see the required fil
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
 This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', you might want to look at https://help.github.com/articles/markdown-basics beforehand.  If you are familiar standard 'markdown', and want to know about the dialect used by 'github.com', look at https://help.github.com/articles/github-flavored-markdown instead.
+
+***
 
 ### naming directories and files in toolkit repositories
 
@@ -96,6 +102,7 @@ Now develop your new operator.  As you add more files and directories to your SP
 
 You can push new and changed files from the cloned repository on your machine to your IBMStreams master repository at any time, using the .......................
 
+***
 
 ### sample applications
 
@@ -103,14 +110,17 @@ As you develop your new operator, you will undoubtedly also develop some small, 
 
  ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
 
+***
+
 ### demo repositories
 
 _to be done_ ..............
+
+***
 
 #### a word about version numbers 
 
 _to be done_ ..........
 
-### instructions for using the Eclipse Git tool with Streams Studio
 
-_to be done, but in another page_ ...............
+***
