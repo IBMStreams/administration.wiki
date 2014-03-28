@@ -88,7 +88,7 @@ You will see these files and directories (and many more) in the 'Project Explore
 
 (Please note that our example is not complete.  Your SPL project will contain lots of other subdirectories and files.)
 
-To add your new project to the repository, right-click it in the 'Project Explorer' view, select 'Team -> Share Project...', like this:
+To add your new project to the repository, right-click it in the 'Project Explorer' view, select 'Team > Share Project...', like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2552868/d3a0a10a-b69e-11e3-9281-2d9ac5b5e1fa.png)
 
@@ -102,7 +102,7 @@ Now develop your new operator.  As you add more files and directories to your SP
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2553279/8fa44876-b6a3-11e3-85e5-a1c3f58fdcea.png)
 
-You can commit your new directories and files to your cloned repository by clicking 'Team -> Commit...' on the pop-up menu in the 'Project Explorer' view, like this:
+You can commit your new directories and files to your cloned repository by clicking 'Team > Commit...' on the pop-up menu in the 'Project Explorer' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2555521/a31fd312-b6c0-11e3-9267-98ddd242bbb4.png)
 
@@ -110,11 +110,11 @@ As you develop your operator, Eclipse will remind you of uncommitted changes by 
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556246/ec38ecce-b6ce-11e3-87a4-5fafe48334f3.png)
 
-Eventually, you will want to push the changes you have committed to the cloned repository on your machine back up to IBMStreams.  You can do this by clicking 'Team -> Push to Upstream' on the pop-up menu in the 'Project Explorer' view, like this:
+Eventually, you will want to push the changes you have committed to the cloned repository on your machine back up to IBMStreams.  You can do this by clicking 'Team > Push to Upstream' on the pop-up menu in the 'Project Explorer' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556166/8b99e6f4-b6cc-11e3-853b-02ec1885a33c.png)
 
-Later, when you are collaborating with other developers, you can pull their changes from IBMStreams down into the cloned repository on your machine by clicking 'Team -> Pull from Upstream' on the pop-up menu in the 'Project Explorer' view, like this:
+Later, when you are collaborating with other developers, you can pull their changes from IBMStreams down into the cloned repository on your machine by clicking 'Team > Pull from Upstream' on the pop-up menu in the 'Project Explorer' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556183/2e0de53e-b6cd-11e3-8139-fdd7850d4371.png)
 
