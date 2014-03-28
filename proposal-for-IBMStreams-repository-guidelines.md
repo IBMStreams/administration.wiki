@@ -54,7 +54,7 @@ This would be a good time to edit your README.md file and replace its contents w
 
 ### naming directories and files in toolkit repositories
 
-Your repository should have at least one directory in its 'root' that is an SPL project.  For toolkit repositories, we suggest that you put all of your types, functions, and operators in one SPL project, and use your namespace as that project's name. 
+Your repository should have at least one directory in its 'root' that is an SPL project.  For toolkit repositories, we suggest that you put all of your types, functions, and operators in one SPL project, and use your namespace as your project's name. 
 
 Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`.  After creating your namespace and operator, your project should contain these files and subdirectories:
 
