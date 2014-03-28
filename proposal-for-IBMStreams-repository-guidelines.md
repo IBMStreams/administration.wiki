@@ -44,7 +44,7 @@ As an example, lets assume that the IBMStreams administrators have created a new
 
 Your repository should have at least one directory in its 'root' that contains an SPL project; the name of this directory should be the same as the namespace of your toolkit or demo application.  
 
-Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we would suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`.  Your project would contain at least these files and subdirectories:
+Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`, the same as your namespace, for your new operator.  Your project will contain at least these files and subdirectories:
 
 - the `com.ibm.streamsx.mynew` directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
 
@@ -62,9 +62,11 @@ Continuing our example, lets assume that you want to create a new operator named
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for your toolkit's documentation.
 
-_A screenshot of the Eclipse 'Project Explorer' view, showing a fully expanded SPL project, would be really helpful here._ ![image](https://cloud.githubusercontent.com/assets/4257805/2549394/155f1344-b675-11e3-8b63-186b51a0ce7a.png)
+You will see these files and directories in the 'Project Explorer' view of Eclipse, like this:
 
-Please note that this example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
+![image](https://cloud.githubusercontent.com/assets/4257805/2550428/fdaa45e4-b682-11e3-90c2-f1574414d083.png)
+
+Please note that our example is very incomplete.  Your SPL project will contain at least these files and subdirectories, and it will also contain also lots of others.
 
 ### sample applications
 
