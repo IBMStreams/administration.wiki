@@ -146,7 +146,21 @@ _to be done_ ..............
 
 #### a word about version numbers 
 
-_to be done_ ..........
+Each SPL project has a version number, which the Streams compiler uses to ensure that all of the dependencies of an application are compatible.  Streams Studio displays these version numbers in brackets after each project's name in the 'Project Explorer' view, like this:
+
+...........screenshot
+
+You can set the version number of your toolkit by selecting 'Edit Toolkit Information...' from its pop-up menu in the 'Project Explorer' view and changing the 'Toolkit version' field, like this:
+
+...........screenshot  
+
+We suggest that you follow this convention for assigning the digits of your toolkit's version number:
+
+- set the first digit to the release of the Streams product you used when developing the project
+
+- set the second digit to zero initially, and increment it whenever you release a version of your toolkit that is not upwards compatible with your previous release
+
+- set the third digit to zero initially, and increment it whenver you release a version of your toolkit that is upwards compatible with your previous release 
 
 
 ***
