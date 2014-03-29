@@ -126,11 +126,11 @@ You'll find more than you ever wanted to know about the Eclipse EGit tool in the
 
 As you develop your new operator, you will undoubtedly also develop some small SPL applications for your own testing.  Those test applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications.
 
-We suggest that you create additional SPL projects for your test applications, separate from the project that contains your new operator.  When SPL developers download your toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
+We suggest that you create additional SPL projects for your sample applications, separate from the project that contains your new operator.  When SPL developers download your toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
 
-Continuing our previous example, let's assume that you have developed a test application in an SPL project named `MyNewOperatorTest`.  When you add this project to your repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
+Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `MyNewOperatorSample`.  When you add this project to your repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
 
-......... screen shot goes here .......
+![image](https://cloud.githubusercontent.com/assets/4257805/2556854/196fe210-b6e3-11e3-94a4-ac94940c135a.png)
 
 When you click 'Finish' on this dialog, Eclipse will move the directory containing your test project into the 'samples' directory of your repository's 'root'.  As with your toolkit project, you won't notice this change in the 'Project Explorer' view, but you will see it in the 'Git Repositories' view, like this:
 
