@@ -127,6 +127,42 @@ You'll find more than you ever wanted to know about the Eclipse EGit tool in the
 
 As you develop your new operator, you will undoubtedly also develop some small, simple SPL applications for your own testing.  Those small applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications................
 
+
+
+with Linux tools.  You will also see 
+
+
+
+
+
+
+
+Later, after you have added these additional projects to your repository as sample applications, and SPL developers download your toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
+
+
+Further continuing our example, lets assume that you have created
+
+
+want to create a new operator named MyNewOperator, and you have chosen the namespace com.ibm.streamsx.mynew for your work. In that case, we suggest that you begin by creating an SPL project named com.ibm.streamsx.mynew. After creating your namespace and operator, your project should contain these files and subdirectories:
+
+the com.ibm.streamsx.mynew directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
+
+the com.ibm.streamsx.mynew/.project file, created automatically by Eclipse, which identifies the directory as an Eclipse project containing SPL source code.
+
+the com.ibm.streamsx.mynew/info.xml file, created automatically by Streams Studio, which identifies the SPL types, functions, and operators in your toolkit.
+
+the com.ibm.streamsx.mynew/LICENSE, a copy of the LICENSE file from the 'root' directory of your repository. You should copy the license file into each project you create. It will then be imported into your users' workspaces, along with your source code,.
+
+the com.ibm.streamsx.mynew/com.ibm.streamsx.mynew subdirectory, created automatically by Streams Studio when you create the namespace com.ibm.streamsx.mynew, which will contain the source code for your toolkit's types, functions, and operators.
+
+the com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator subdirectory, created automatically by Streams Studio when you create the MyNewOperator operator, which will contain the source code for the operator.
+
+the com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml file, created automatically by Streams Studio when you create the MyNewOperator operator, which describes the operator's input and output ports, parameters, window options, and library dependencies.
+
+the com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/doc subdirectory, which we suggest you create manually for your toolkit's documentation.
+
+
+
  ![image](https://cloud.githubusercontent.com/assets/4257805/2549407/454873d4-b675-11e3-8636-698bafdd24ec.png)
 
 ***
