@@ -138,12 +138,6 @@ When you click 'Finish' on this dialog, Eclipse will move the directory containi
 
 ***
 
-### demo repositories
-
-_to be done_ ..............
-
-***
-
 #### a word about version numbers 
 
 Each SPL project has a version number, which the Streams compiler uses to ensure that all of the dependencies of an application are compatible.  Streams Studio displays these version numbers in brackets after each project's name in the 'Project Explorer' view, like this:
@@ -162,5 +156,10 @@ We suggest that you follow this convention when assigning the digits of your too
 
 - set the third digit to zero initially, and increment it whenver you release a version of your toolkit that is upwards compatible with your previous release 
 
+*** 
+
+### demo repositories
+
+_to be done_ ..............
 
 ***
