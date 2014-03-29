@@ -148,6 +148,7 @@ You can set the version number of your toolkit by selecting 'Edit Toolkit Inform
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556917/83242af6-b6e6-11e3-85d4-4bf33db51ea2.png)  
 
+**Discussion for versioning happening in this issue:** [Issue 5](https://github.com/IBMStreams/toolkits/issues/5)
 We suggest that you follow this convention when assigning the digits of your toolkit's version number:
 
 - set the first digit to the release of the Streams product you used when developing the project **Question**: _Never seen a requirement like this, where somewhat independent items are linked. Typically a change in major number of a version indicates some significant new functionality, not what was used to develop it. A toolkit already contains meta-data about the required version of Streams._
