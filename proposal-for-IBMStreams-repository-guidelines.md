@@ -128,14 +128,13 @@ As you develop your new operator, you will undoubtedly also develop some small S
 
 We suggest that you create additional SPL projects for your sample applications, separate from the project that contains your new operator.  When SPL developers download your toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
 
-Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `MyNewOperatorSample`.  When you add this project to your repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
+Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `MyNewOperatorSample` in the namespace `com.ibm.streamsx.mynew.sample`.  When you add this project to your repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556854/196fe210-b6e3-11e3-94a4-ac94940c135a.png)
 
 When you click 'Finish' on this dialog, Eclipse will move the directory containing your test project into the 'samples' directory of your repository's 'root'.  As with your toolkit project, you won't notice this change in the 'Project Explorer' view, but you will see it in the 'Git Repositories' view, like this:
 
-
-
+![image](https://cloud.githubusercontent.com/assets/4257805/2556863/1ccfb006-b6e4-11e3-986a-b0ffd4deb6c9.png)
 
 ***
 
