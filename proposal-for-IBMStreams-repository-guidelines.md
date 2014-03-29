@@ -24,9 +24,9 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 The name of your repository will appear in the IBMStreams 'table of contents' at <https://github.com/IBMStreams>.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
-For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's root URL is <https://github.com/IBMStreams/NetworkPacketToolkit>. Streams developers can download the toolkit from the URL <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
+For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's home page is at <https://github.com/IBMStreams/NetworkPacketToolkit>. Streams developers can download the toolkit's distribution package from <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
 
-For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  The repository's root URL is  <https://github.com/IBMStreams/NetworkTrafficDemo>. Streams developers can download the demo from the URL <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
+For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  Its home page is  <https://github.com/IBMStreams/NetworkTrafficDemo>, and Streams developers can download its package from <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
 
 ***
 
@@ -36,13 +36,13 @@ When the IBMStreams administrators create a new repository for you, it will be e
 
 - The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
-- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the home page of your repository at its root URL.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
+- The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the repository's home page.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
 
 - the __.gitignore__ file specifies files and directories that should not be uploaded to IBMStreams when you synchronize your repository, that is, when you push your changes back to IBMStreams.  Initially, it will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add their names here.
 
 You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  There are instructions for adding EGit to Streams Studio on ... _another page in this wiki that I haven't written yet_ ...
 
-As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new repository's home page at its 'root URL' <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
+As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new repository's home page at <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
 
 To clone your new repository into Streams Studio, first copy its 'clone URL' by clicking this button on your repository's home page:
 
