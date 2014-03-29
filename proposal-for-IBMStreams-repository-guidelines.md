@@ -102,7 +102,7 @@ Now develop your new operator.  As you add more files and directories to your SP
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2553279/8fa44876-b6a3-11e3-85e5-a1c3f58fdcea.png)
 
-You can commit your new directories and files to your cloned repository by clicking 'Team > Commit...' on the pop-up menu in the 'Project Explorer' view, like this:
+You can commit your new directories and files to your cloned repository by clicking 'Team > Commit...' on their pop-up menus in the 'Project Explorer' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2555521/a31fd312-b6c0-11e3-9267-98ddd242bbb4.png)
 
@@ -154,7 +154,7 @@ You can set the version number of your toolkit by selecting 'Edit Toolkit Inform
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556917/83242af6-b6e6-11e3-85d4-4bf33db51ea2.png)  
 
-We suggest that you follow this convention for assigning the digits of your toolkit's version number:
+We suggest that you follow this convention when assigning the digits of your toolkit's version number:
 
 - set the first digit to the release of the Streams product you used when developing the project
 
