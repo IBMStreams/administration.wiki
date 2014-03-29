@@ -148,11 +148,11 @@ _to be done_ ..............
 
 Each SPL project has a version number, which the Streams compiler uses to ensure that all of the dependencies of an application are compatible.  Streams Studio displays these version numbers in brackets after each project's name in the 'Project Explorer' view, like this:
 
-...........screenshot
+![image](https://cloud.githubusercontent.com/assets/4257805/2556920/a0293966-b6e6-11e3-857a-bc37537ea5c6.png)
 
 You can set the version number of your toolkit by selecting 'Edit Toolkit Information...' from its pop-up menu in the 'Project Explorer' view and changing the 'Toolkit version' field, like this:
 
-...........screenshot  
+![image](https://cloud.githubusercontent.com/assets/4257805/2556917/83242af6-b6e6-11e3-85d4-4bf33db51ea2.png)  
 
 We suggest that you follow this convention for assigning the digits of your toolkit's version number:
 
