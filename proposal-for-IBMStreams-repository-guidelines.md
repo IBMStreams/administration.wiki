@@ -140,7 +140,7 @@ When you click 'Finish' on this dialog, Eclipse will move the directory containi
 
 #### a word about version numbers 
 
-Each SPL project has a version number, which the Streams compiler uses to ensure that all of the dependencies of an application are compatible.  Streams Studio displays these version numbers in brackets after each project's name in the 'Project Explorer' view, like this:
+Each SPL project has a version number composed of three digits, which the Streams compiler uses to ensure that all of the dependencies of an application are compatible.  Streams Studio displays version numbers in brackets after each project's name in the 'Project Explorer' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556920/a0293966-b6e6-11e3-857a-bc37537ea5c6.png)
 
@@ -148,8 +148,11 @@ You can set the version number of your toolkit by selecting 'Edit Toolkit Inform
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556917/83242af6-b6e6-11e3-85d4-4bf33db51ea2.png)  
 
-**Discussion for versioning happening in this issue:** [Issue 5](https://github.com/IBMStreams/toolkits/issues/5)
-We suggest that you follow this convention when assigning the digits of your toolkit's version number:
+_Discussion for versioning is in [Issue 5](https://github.com/IBMStreams/toolkits/issues/5)._
+
+The version number is set to "1.0.0" automatically when you create a new SPL project.  We suggest that you follow this convention when assigning the digits of your toolkit's version number:
+
+- increment the first digit of the version number when you make changes that are not backwards-compatible, and may break applications that depend upon your code.  For example, if you change the name or namespace of your operator, or add a required parameter, or delete a deprecated parameter, then your users will need to change their applications when they upgrade to your new version.  A change in the first digit is a cue to your users that this version of your toolkit contains major changes.
 
 - set the first digit to the release of the Streams product you used when developing the project **Question**: _Never seen a requirement like this, where somewhat independent items are linked. Typically a change in major number of a version indicates some significant new functionality, not what was used to develop it. A toolkit already contains meta-data about the required version of Streams._
 
