@@ -156,7 +156,7 @@ The version number is set to `1.0.0` automatically when you create a new SPL pro
 
 - increment the second digit whenever you add new capabilities that are backwards-compatible with previous versions.  For example, if you add a new function or operator to your toolkit, or add an optional parameter to an old operator with a default value that does not change the operator's behavior, then your users will not need to change their applications when they upgrade to your new version, but they may want to, to take advantage of its new capabilities.  A change in the second digit is a cue for your users to review its documentation.
 
-- increment the third digit whenever you make changes that don't require any attention from your users.  For example, if you fix a bug in a function or improve the performance of an operator, then your users can upgrade to your new version without revising their code or reviewing your documentation.
+- increment the third digit whenever you make changes that don't require any attention from your users.  For example, if you fix a bug in a function, or improve the performance of an operator, or add another sample application, then your users can upgrade to your new version without revising their code or reviewing your documentation.
 
 **Question**: 
 
