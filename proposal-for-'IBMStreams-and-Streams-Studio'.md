@@ -18,8 +18,7 @@ The instructions on this page will get you started with Git and EGit, but then y
 
 IBMStreams is a collection of Git repositories containing toolkits for the IBM [InfoSphere Streams](http://www-01.ibm.com/software/data/infosphere/stream-computing/) product.  They extend its capabilities beyond the [standard toolkit](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.spl-standard-toolkit-reference.doc/doc/splstdtlkt-container.html) and [specialized toolkits](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.spl-language-specification.doc/doc/tlkt-container.html) that are packaged with the product.
 
-
-
+The IBMStreams repositories are hosted by <https://github.com/>, and provided as open source under the [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0).  They are administered by IBM employees, and are free to all for both use and collaboration.
 
 ***
 #### create your SSH keys
