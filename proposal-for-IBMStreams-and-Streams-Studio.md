@@ -59,6 +59,6 @@ Click 'Next' twice in the dialog.  When you reach its 'Local Destination' panel,
 
 When you click 'Finish', EGit will copy the IBMStreams repository into your local machine, and then import all of the projects in the repository into your Eclipse workspace, and then keep track of all the changes you make to it.  When you switch back from the Git perspective to the InfoSphere Streams perspective, you should see all of the projects imported from the repository in the 'Project Explorer' view.  
 
-_Note:_ Git creates a directory named `$HOME/git` and keeps cloned repository directories and files there.  EGit puts links to them in your Eclipse workspace.  You may find this confusing if you are accustomed to looking at your Eclipse workspace directory with Linux tools such as Nautilus, but it all works out.  That's the magic of Git.
+_Note:_ Git creates a directory named `$HOME/git` on your machine and keeps cloned repository directories and files there.  EGit puts links to them in your Eclipse workspace.  You may find this confusing if you are accustomed to looking at your Eclipse workspace directory with Linux tools such as Nautilus, but it all works out.  That's the magic of Git.
 
 ***
