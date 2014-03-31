@@ -1,8 +1,8 @@
 #  Toolkit Versions
 
-Proposal is being discussed in 
+Proposal is being discussed in [issue #5](https://github.com/IBMStreams/toolkits/issues/5)
 
-and is now documented as a section in [issue #5](https://github.com/IBMStreams/toolkits/issues/5)
+and is now documented as a section in 
 
 https://github.com/IBMStreams/toolkits/wiki/proposal-for-IBMStreams-repository-guidelines
 
