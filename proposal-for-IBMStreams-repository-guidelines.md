@@ -4,7 +4,7 @@ _Note: This page is a work in progress.  Comments, criticisms, additions, and al
 
 ***
 
-### some terminology used in these guidelines
+#### some terminology used in these guidelines
 
 These guidelines use a few keywords to mean similar but distinct layers of organization.  To be clear, this is what we mean:
 
@@ -20,7 +20,7 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 ***
 
-### naming your repository
+#### naming your repository
 
 The name of your repository will appear in the IBMStreams 'table of contents' at <https://github.com/IBMStreams>.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
 
@@ -30,7 +30,7 @@ For another example, an application that uses the toolkit to demonstrate network
 
 ***
 
-### these top-level files are required
+#### these top-level files are required
 
 When the IBMStreams administrators create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
 
@@ -60,7 +60,7 @@ This would be a good time to edit your README.md file and replace its contents w
 
 ***
 
-### naming directories and files in toolkit repositories
+#### naming directories and files in toolkit repositories
 
 Your repository should have at least one directory in its 'root' that is an SPL project.  For toolkit repositories, we suggest that you put all of your types, functions, and operators in one SPL project, and use your namespace as your project's name. 
 
@@ -122,7 +122,7 @@ You'll find more than you ever wanted to know about the Eclipse EGit tool in the
 
 ***
 
-### sample applications
+#### sample applications
 
 As you develop your new operator, you will undoubtedly also develop some small SPL applications for your own testing.  Those test applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications.
 
