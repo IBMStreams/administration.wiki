@@ -36,10 +36,20 @@ To add the Eclipse Git tool (EGit) to Streams Studio, launch Studio and select '
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2569817/86f4e9ec-b8f1-11e3-8946-e338d067b414.png)
 
-Then click through the remaining dialog panels, click 'Finish', and restart Eclipse when prompted.
+Then click through the remaining dialog panels, click 'Finish', and restart Eclipse when prompted.  After Eclipse restarts, you should open the new 'Git' perspective to prepare for cloning an IBMStreams repository.
 
 ***
 #### clone an IBMStreams repository
+
+To clone a copy of an IBMStreams repository into Streams Studio on your machine, first go to its home page by clicking on its title at <https://github.com/IBMStreams>.  On the repository's home page, copy its 'clone URL' by clicking this button:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2550190/7f6fc692-b680-11e3-9239-24f2d6db7213.png)
+
+Then, in Streams Studio, clone the repository on your machine by clicking this button in the 'Git Repositories' view:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2550201/90e656b6-b680-11e3-90b6-51a6a0ed283b.png)
+
+and so on .......................
 
 ***
 #### develop your Streams toolkit
