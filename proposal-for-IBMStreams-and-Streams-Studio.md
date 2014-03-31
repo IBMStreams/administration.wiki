@@ -53,7 +53,7 @@ Most of the dialog's fields will be filled in automatically from the 'clone URL'
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2570147/7826fd0c-b8f5-11e3-92c9-b45619a17324.png)
 
-Click 'Next' twice in the dialog to its 'Local Destination' panel and select 'Import all projects after clone finishes', like this:
+Click 'Next' twice in the dialog.  When you reach its 'Local Destination' panel, select 'Import all projects after clone finishes', like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2570186/0196fcea-b8f6-11e3-89e2-3f79d4e195f6.png)
 
