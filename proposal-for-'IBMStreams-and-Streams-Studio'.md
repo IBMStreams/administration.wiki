@@ -51,7 +51,8 @@ Then, in Streams Studio, start the 'Clone Git Repository' dialog by clicking thi
 
 Most of the dialog's fields will be filled in automatically from the 'clone URL' in your clipboard, but you may need to select the SSH protocol, like this:
 
-![image](https://cloud.githubusercontent.com/assets/4257805/2570095/b9ab1930-b8f4-11e3-8809-d6c8fa7aa89b.png)
+![image](https://cloud.githubusercontent.com/assets/4257805/2570147/7826fd0c-b8f5-11e3-92c9-b45619a17324.png)
+
 
 
 ***
