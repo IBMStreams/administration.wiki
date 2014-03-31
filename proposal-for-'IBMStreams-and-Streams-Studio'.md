@@ -29,10 +29,14 @@ You will need a Secure Shell (SSH) **public/private key pair** for your GitHub a
 
 You can create your GitHub account by filling in the [Join GitHub](https://github.com/join) form. After you have signed into your account, add your public SSH key by filling in the [Add SSH key](https://github.com/settings/ssh) form.  You should copy your **public key** from the `$HOME/.ssh/id_dsa.pub` file on your machine into the "Key" field of the form.  Keep your **private key** a secret.
 
-
 ***
 #### install the Eclipse Git tool (EGit) in Streams Studio
 
+To add the Eclipse Git tool (EGit) to Streams Studio, launch Studio and select 'Help > Install New Software ...' from the Eclipse menu.  In the 'Work with' field, enter 'http://download.eclipse.org/egit/updates'.  When package names appear below it, expand the 'Eclipse Git Team Provider' feature and select the 'Eclipse Git Team Provider' plugin, like this: 
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2569817/86f4e9ec-b8f1-11e3-8946-e338d067b414.png)
+
+and so on........................
 
 ***
 #### clone an IBMStreams repository
