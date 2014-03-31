@@ -40,7 +40,7 @@ When the IBMStreams administrators create a new repository for you, it will be e
 
 - the __.gitignore__ file specifies files and directories that should not be uploaded to IBMStreams when you synchronize your repository, that is, when you push your changes back to IBMStreams.  Initially, it will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add their names here.
 
-You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  There are instructions for adding EGit to Streams Studio on the [[other page|proposal for 'IBMStreams and Streams Studio']] page.
+You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  See the instructions for using [[IBMStreams and Streams Studio|proposal for IBMStreams and Streams Studio]].
 
 As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new repository's home page at <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
 
