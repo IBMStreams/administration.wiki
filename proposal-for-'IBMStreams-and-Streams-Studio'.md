@@ -25,11 +25,9 @@ The IBMStreams repositories are hosted by [GitHub](https://github.com/), and pro
 
 You will need a [GitHub](https://github.com/) account to use IBMStreams.  If you already have one, you can use it, or if not, you can create one for free.
 
-You will need a Secure Shell (SSH) public/private key pair for your GitHub account.  If you already have SSH keys on your machine, perhaps created by the ["First Steps"](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.install-admin.doc/doc/ibminfospherestreams-install-first-steps-application.html) application when you installed InfoSphere Streams, you can use them with GitHub.
+You will need a Secure Shell (SSH) **public/private key pair** for your GitHub account.  If you already have SSH keys on your machine, perhaps created by the ["First Steps"](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.install-admin.doc/doc/ibminfospherestreams-install-first-steps-application.html) application when you installed InfoSphere Streams, you can use them with GitHub.  If you do not already have SSH keys, you should create them now before proceeding.  Follow these instructions to [create SSH keys on your machine](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.cfg.doc/doc/ibminfospherestreams-user-configuring-secureshellaccess.html) using a Linux command prompt.
 
-If you do not already have SSH key, you should create them now before proceeding.  Follow these instructions to [create SSH keys on your machine](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.cfg.doc/doc/ibminfospherestreams-user-configuring-secureshellaccess.html) using a Linux command prompt.
-
-You can create your GitHub account by filling in the [Join GitHub](https://github.com/join) form. After you have signed into your account, add your public SSH key by filling in the [Add SSH key](https://github.com/settings/ssh) form, copying your public key from the `$HOME/.ssh/id_dsa.pub` file on your machine into the "Key" field of the form.
+You can create your GitHub account by filling in the [Join GitHub](https://github.com/join) form. After you have signed into your account, add your public SSH key by filling in the [Add SSH key](https://github.com/settings/ssh) form, copying your **public key** from the `$HOME/.ssh/id_dsa.pub` file on your machine into the "Key" field of the form.
 
 
 ***
