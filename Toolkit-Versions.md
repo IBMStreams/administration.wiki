@@ -1,5 +1,14 @@
 #  Toolkit Versions
 
+Proposal is being discussed in 
+
+and is now documented as a section in [issue #5](https://github.com/IBMStreams/toolkits/issues/5)
+
+https://github.com/IBMStreams/toolkits/wiki/proposal-for-IBMStreams-repository-guidelines
+
+***
+
+
 Should there be guidelines for how toollkits handle version numbers? It's probably tied into how releases are done, which may be up to each toolkit project, but recently while working on a Streams application ensuring people had the same toolkit was an issue, it would have been helped by a clear toolkit version policy.
 
 Some options:
