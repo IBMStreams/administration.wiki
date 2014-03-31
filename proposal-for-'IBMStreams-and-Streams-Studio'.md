@@ -53,9 +53,12 @@ Most of the dialog's fields will be filled in automatically from the 'clone URL'
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2570147/7826fd0c-b8f5-11e3-92c9-b45619a17324.png)
 
+Click Next twice in the dialog to its 'Local Destination' panel and select 'Import all projects after clone finishes', like this:
 
+![image](https://cloud.githubusercontent.com/assets/4257805/2570186/0196fcea-b8f6-11e3-89e2-3f79d4e195f6.png)
 
-***
-#### develop your Streams toolkit
+When you click 'Finish', EGit will copy the IBMStreams repository into your local machine, and then import all of the projects in the repository into your Eclipse workspace, and then keep track of all the changes you make to it.  When you switch back from the Git perspective to the InfoSphere Streams perspective, you should see all of the projects imported from the repository in the 'Project Explorer' view.  
+
+_Note:_ Git creates a directory named `$HOME/git` and keeps cloned repository directories and files there.  EGit puts links to them in your Eclipse workspace.  You may find this confusing if you are accustomed to looking at your Eclipse workspace directory with Linux tools such as Nautilus.
 
 ***
