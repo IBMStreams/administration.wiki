@@ -41,15 +41,18 @@ Then click through the remaining dialog panels, click 'Finish', and restart Ecli
 ***
 #### clone an IBMStreams repository
 
-To clone a copy of an IBMStreams repository into Streams Studio on your machine, first go to its home page by clicking on its title at <https://github.com/IBMStreams>.  On the repository's home page, copy its 'clone URL' by clicking this button:
+To clone a copy of an IBMStreams repository into Streams Studio on your machine, first go to its home page by clicking on its title at <https://github.com/IBMStreams>.  On the repository's home page, copy its 'clone URL' to your clipboard by clicking this button:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550190/7f6fc692-b680-11e3-9239-24f2d6db7213.png)
 
-Then, in Streams Studio, clone the repository on your machine by clicking this button in the 'Git Repositories' view:
+Then, in Streams Studio, start the 'Clone Git Repository' dialog by clicking this button in the 'Git Repositories' view:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550201/90e656b6-b680-11e3-90b6-51a6a0ed283b.png)
 
-and so on .......................
+Most of the dialog's fields will be filled in automatically from the 'clone URL' in your clipboard, but you may need to select the SSH protocol, like this:
+
+![image](https://cloud.githubusercontent.com/assets/4257805/2570095/b9ab1930-b8f4-11e3-8809-d6c8fa7aa89b.png)
+
 
 ***
 #### develop your Streams toolkit
