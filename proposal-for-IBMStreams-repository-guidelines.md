@@ -34,7 +34,7 @@ For another example, an application that uses the toolkit to demonstrate network
 
 When the IBMStreams administrators create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
 
-- The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the Apache License, version 2.0, and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
+- The __LICENSE.md__ file states that the contents of your repository can be distributed and used under the terms of the [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0), and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
 - The __README.md__ file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the repository's home page.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
 
