@@ -157,9 +157,9 @@ The version number is set to `1.0.0` automatically when you create a new SPL pro
 
 - increment the third digit whenever you make changes that don't require any attention from your users.  For example, if you fix a bug in a function, or improve the performance of an operator, then your users can upgrade to your new version without revising their code or reviewing your documentation.
 
-These rules follow [OSGi Semantic Versioning](http://www.osgi.org/wiki/uploads/Links/SemanticVersioning.pdf), the definitions on page 7 are effective to those above but modified for SPL project context.
+This convention follows the [OSGi Semantic Versioning](http://www.osgi.org/wiki/uploads/Links/SemanticVersioning.pdf) definitions (see page 7), slightly modified for SPL project context.
 
-Sample applications are in their own toolkit (as is any SPL application) and thus have version numbers that are independent of the main toolkit. Their version should follow the same policy.
+Sample applications in their own SPL projects have their own version numbers, independent of the project containing the toolkit's functions and operators. Their versions should follow the same convention.
 
 *** 
 
