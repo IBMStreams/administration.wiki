@@ -10,11 +10,11 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 - an IBMStreams __repository__ is the top level of organization for your source code -- the 'root' for your directories and files.  All of the IBMStreams repositories are listed in its 'table of contents' at <https://github.com/IBMStreams>.  Some repositories contain a toolkit of SPL functions and operators that Streams developers can use when composing their own applications.  Other repositories contain a complete Streams application that demonstrates how to solve a problem.  When other github developers clone your repository, everything in it will be copied to their machine, and github will keep track of changes between their copy and yours.  For example, [streamsx.inet](https://github.com/IBMStreams/streamsx.inet) and [streamsx.messaging](https://github.com/IBMStreams/streamsx.messaging) are IBMStreams repositories.
 
-- a Streams __toolkit__ is a repository containing source code for a collection of related SPL types, functions, operators, and documentation that Streams developers can use when composing their applications.  You should place all of that source code in one SPL project, and place that project in the 'root' of your repository.  Your toolkit may also have projects containing sample applications, test data, or other types of source code.  For example, [com.ibm.streamsx.inet](https://github.com/IBMStreams/streamsx.inet/com.ibm.streamsx.inet) is a toolkit within a repository.
+- a Streams __toolkit__ is a repository containing source code for a collection of related SPL types, functions, operators, and documentation that Streams developers can use when composing their applications.  You should place all of that source code in one SPL project, and place that project in the 'root' of your repository.  Your toolkit may also have projects containing sample applications, test data, or other types of source code.  For example, [com.ibm.streamsx.inet](https://github.com/IBMStreams/streamsx.inet/tree/master/com.ibm.streamsx.inet) is a toolkit within a repository.
 
 - a Streams __demo__ is a repository containing source code for a complete application that demonstrates how to solve a problem with Streams.  Your demo repository should contain at least one SPL project, and may have many more.  It may also contain other projects containing C/C++ source code, Java source code, documentation, and data needed to complete the demo.  Your demo may depend upon one or more Streams toolkits that users must obtain and install separately.  For example, [NetworkTrafficDemo](https://github.com/IBMStreams/NetworkTrafficDemo) is a demo repository.
 
-- an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, and/or Java source code.  Your repository can contain many projects of different types. When Streams developers download a distribution package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.inet](https://github.com/IBMStreams/streamsx.inet/com.ibm.streamsx.inet) is an SPL project (and an SPL toolkit).
+- an Eclipse __project__ is a directory containing a particular type of source code that Streams Studio can compile and execute. Most projects contain SPL, C/C++, and/or Java source code.  Your repository can contain many projects of different types. When Streams developers download a distribution package containing your repository into Streams Studio, they can choose which projects are unpacked into their Eclipse workspace. For example, [com.ibm.streamsx.inet](https://github.com/IBMStreams/streamsx.inet/tree/master/com.ibm.streamsx.inet) is an SPL project (that is an SPL toolkit).
 
 - an SPL __namespace__ is a string that uniquely identifies a set of related source code files.  Streams uses namespaces to identify the collection of functions and operators in a toolkit, and the main composite of a demo application.  Streams Studio uses namespaces to name the subdirectories containing source files in SPL projects.  You should choose a unique namespace for the toolkit or demo in your repository to ensure that the names of your operators or composites don't conflict with someone else's.  IBMStreams follows the Java convention of hierarchical namespaces, which makes it easy to choose unique namespaces without a central registry.  Within IBMStreams, namespaces (and Java packages) should start with `com.ibm.streamsx.`, for example, `com.ibm.streamsx.inet` and `com.ibm.streamsx.messaging` are the namespaces for the Inet toolkit and Messaging toolkit, respectively.
 
@@ -22,65 +22,64 @@ These guidelines use a few keywords to mean similar but distinct layers of organ
 
 #### naming your repository
 
-The name of your repository will appear in the IBMStreams 'table of contents' at <https://github.com/IBMStreams>.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio.  We suggest that you give your repository a descriptive name that reads the way you will talk about it.  
+The name of your repository will appear in the IBMStreams 'table of contents' at <https://github.com/IBMStreams>.  It will be used in the URL for your repository, in the path of its directories and files, and in the distribution package that Streams developers download into Streams Studio. The name will generally be selected during the discussion for adding the toolkit and its repository.
 
-For example, a toolkit of operators for parsing network packets is in the repository named `NetworkPacketToolkit`.  The toolkit's home page is at <https://github.com/IBMStreams/NetworkPacketToolkit>. Streams developers can download the toolkit's distribution package from <https://github.com/IBMStreams/NetworkPacketToolkit/archive/master.zip>.  
-
-For another example, an application that uses the toolkit to demonstrate network traffic monitoring is in the repository named `NetworkTrafficDemo`.  Its home page is  <https://github.com/IBMStreams/NetworkTrafficDemo>, and Streams developers can download its package from <https://github.com/IBMStreams/NetworkTrafficDemo/archive/master.zip>.
+For example, a toolkit of operators for messaging is in the repository named `streamsx.messaging`.  The repository's home page is at <https://github.com/IBMStreams/streamsx.messaging>.
 
 ***
 
 #### these top-level files are required
 
-When the IBMStreams administrators create a new repository for you, it will be empty except for these files  at its top level, that is, in its 'root' directory:
+When the IBMStreams administrators create a new repository, it will be empty except for these files  at its top level, that is, in its 'root' directory:
 
-- The [__LICENSE.md__](https://github.com/IBMStreams/toolkits/blob/master/LICENSE.md) file states that the contents of your repository can be distributed and used under the terms of the [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0), and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
+- The [__LICENSE.md__](https://github.com/IBMStreams/toolkits/blob/master/LICENSE.md) file states that the contents of the repository can be distributed and used under the terms of the [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0), and it contains a link to the full text of the license.  You should not alter this file, and you should copy it into each SPL project you add to your repository.
 
-- The [__README.md__](https://github.com/IBMStreams/toolkits/blob/master/README.md) file should describe what your repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the repository's home page.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use your repository.  You can use 'markdown' to format the file's contents for display.
+- The [__README.md__](https://github.com/IBMStreams/toolkits/blob/master/README.md) file should describe what the repository contains, how it is organized, and what dependencies it has.  This file will be displayed on the repository's home page.  Initially, it will contain only some skeletal text.  You should replace that with details other Streams developers will need to use the repository.  You can use 'markdown' to format the file's contents for display.
 
 - the [__.gitignore__](https://github.com/IBMStreams/toolkits/blob/master/.gitignore) file specifies files and directories that should not be uploaded to IBMStreams when you synchronize your repository, that is, when you push your changes back to IBMStreams.  Initially, it will exclude temporary files and directories commonly associated with Streams development.  If your work yields other temporary files that should not be uploaded to IBMStreams, you should add their names here.
 
-You will want to immediately 'clone' your new repository, that is, make a copy of it on the machine where you will develop your toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  See the instructions for using [[IBMStreams and Streams Studio|proposal for IBMStreams and Streams Studio]].
+Work on a repository usually takes place in your own fork that you create, though if you are a committer you may also work directly against the IBMStreamsx repository.
+You will want to immediately 'clone' the new repository, that is, make a copy of it on the machine where you will develop the toolkit or demo application.  You can use the [Eclipse Git tool (EGit)](https://wiki.eclipse.org/EGit/User_Guide) to do this from within Streams Studio.  See the instructions for using [[IBMStreams and Streams Studio|proposal for IBMStreams and Streams Studio]].
 
-As an example, lets assume that the IBMStreams administrators have created a new repository for you named `MyNewToolkit`.  You can see your new repository's home page at <https://github.com/ejpring/MyNewToolkit>.  Note that the README.md file is prominently displayed there.  
+As an example, lets assume that the IBMStreams administrators have created a new repository named `streamsx.jdbc`.  You can see the new repository's home page at <https://github.com/IBMStreams/streamsx.jdbc>.  Note that the README.md file is prominently displayed there.  
 
-To clone your new repository into Streams Studio, first copy its 'clone URL' by clicking this button on your repository's home page:
+To clone the new repository into Streams Studio, first copy its 'clone URL' by clicking this button on your repository's home page:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550190/7f6fc692-b680-11e3-9239-24f2d6db7213.png)
 
-Then clone your repository into Streams Studio by clicking this button in the 'Git Repositories' view of Eclipse:
+Then clone the repository into Streams Studio by clicking this button in the 'Git Repositories' view of Eclipse:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550201/90e656b6-b680-11e3-90b6-51a6a0ed283b.png)
 
-After cloning your repository into Streams Studio, you will see the required files in the 'Git Repositories' view of Eclipse, like this:
+After cloning the repository into Streams Studio, you will see the required files in the 'Git Repositories' view of Eclipse, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2550214/a56f5ac4-b680-11e3-9168-ac45b6060b6a.png)
 
-This would be a good time to edit your README.md file and replace its contents with a description of what your repository will contain.  If you are not familiar with 'markdown', [skim the basics](https://help.github.com/articles/markdown-basics) first.  If you are, [review the dialect](https://help.github.com/articles/github-flavored-markdown) used here.
+This would be a good time to edit your README.md file and replace its contents with a description of what the repository will contain.  If you are not familiar with 'markdown', [skim the basics](https://help.github.com/articles/markdown-basics) first.  If you are, [review the dialect](https://help.github.com/articles/github-flavored-markdown) used here.
 
 ***
 
 #### naming directories and files in toolkit repositories
 
-Your repository should have at least one directory in its 'root' that is an SPL project.  For toolkit repositories, we suggest that you put all of your types, functions, and operators in one SPL project, and use your namespace as your project's name. 
+A IBMStreamsx repository should have at least one directory in its 'root' that is an SPL project.  For toolkit repositories, we suggest that you put all of your types, functions, and operators in one SPL project, and use your namespace as the project's name. 
 
-Continuing our example, lets assume that you want to create a new operator named `MyNewOperator`, and you have chosen the namespace `com.ibm.streamsx.mynew` for your work.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.mynew`.  After creating your namespace and operator, your project should contain these files and subdirectories:
+Continuing our example, lets assume that you want to create a new operator named `JDBCInsert`.  In that case, we suggest that you begin by creating an SPL project named `com.ibm.streamsx.jdbc`.  After creating the  `com.ibm.streamsx.jdbc` namespace (to be consistent with the repository name) and operator, your project should contain these files and subdirectories:
 
-- the `com.ibm.streamsx.mynew` directory itself, which will contain the SPL project for your toolkit's types, functions, operators, documentation, and sample applications.
+- the `com.ibm.streamsx.jdbc` directory itself, which will contain the SPL project for the toolkit's types, functions, operators, documentation, and sample applications.
 
-- the `com.ibm.streamsx.mynew/.project` file, created automatically by Eclipse, which identifies the directory as an Eclipse project containing SPL source code.
+- the `com.ibm.streamsx.jdbc/.project` file, created automatically by Eclipse, which identifies the directory as an Eclipse project containing SPL source code.
 
-- the `com.ibm.streamsx.mynew/info.xml` file, created automatically by Streams Studio, which identifies the SPL types, functions, and operators in your toolkit.
+- the `com.ibm.streamsx.jdbc/info.xml` file, created automatically by Streams Studio, which identifies the SPL types, functions, and operators in the toolkit.
 
-- the `com.ibm.streamsx.mynew/LICENSE.md`, a copy of the `LICENSE` file from the 'root' directory of your repository.  You should copy the license file into each project you create.  It will then be imported into your users' workspaces, along with your source code,.
+- the `com.ibm.streamsx.jdbc/LICENSE.md`, a copy of the `LICENSE` file from the 'root' directory of the repository.  You should copy the license file into each project you create.  It will then be imported into your users' workspaces, along with the source code,.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew` subdirectory, created automatically by Streams Studio when you create the namespace `com.ibm.streamsx.mynew`, which will contain the source code for your toolkit's types, functions, and operators.
+- the `com.ibm.streamsx.jdbc/com.ibm.streamsx.jdbc` subdirectory, created automatically by Streams Studio when you create the namespace `com.ibm.streamsx.jdbc`, which will contain the source code for the toolkit's types, functions, and operators. Note within the toolkit you are free to use any namespace under `com.ibm.streamsx.jdbc`, some toolkits will use multiple sub-namespaces to separate out functionality.
 
-- the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator` subdirectory, created automatically by Streams Studio when you create the `MyNewOperator` operator, which will contain the source code for the operator.
+- the `com.ibm.streamsx.jdbc/com.ibm.streamsx.jdbc/JDBCInsert` subdirectory, created automatically by Streams Studio when you create the `JDBCInsert` C++ primitive operator, which will contain the source code for the operator.
 
 - the `com.ibm.streamsx.mynew/com.ibm.streamsx.mynew/MyNewOperator/MyNewOperator.xml` file, created automatically by Streams Studio when you create the `MyNewOperator` operator, which describes the operator's input and output ports, parameters, window options, and library dependencies.
 
-- the `com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for your toolkit's documentation. SPLDOC (spl-make-doc command) can be used to create documentation for your toolkit from comments in the source, similar to Javadoc for Java code.
+- the `com.ibm.streamsx.mynew/doc` subdirectory, which we suggest you create manually for the toolkit's documentation. SPLDOC (spl-make-doc command) can be used to create documentation for the toolkit from comments in the source, similar to Javadoc for Java code.
 
 You will see these files and directories (and many more) in the 'Project Explorer' view of Eclipse, like this:
 
@@ -98,7 +97,7 @@ Then, in the 'Configure Git Repository' dialog, select your repository in the 'R
 
 When you click 'Finish' in this dialog, Eclipse will move your project's files from your Eclipse workspace directory (the 'Current Location' in the dialog) to your cloned repository directory (the 'Target Location' in the dialog).  You won't notice this move in the 'Project Explorer' view, but you will when you look at your directories with a Linux file explorer such as Nautilus.
 
-Now develop your new operator.  As you add more files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine. Eclipse will add small 'question marks' to their icons in the 'Project Explorer' view to remind you that they have not yet been committed your cloned repository, like this:
+Now develop the new operator.  As you add more files and directories to your SPL project, they will be stored in the cloned repository's directory on your machine. Eclipse will add small 'question marks' to their icons in the 'Project Explorer' view to remind you that they have not yet been committed your cloned repository, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2553279/8fa44876-b6a3-11e3-85e5-a1c3f58fdcea.png)
 
@@ -124,15 +123,15 @@ You'll find more than you ever wanted to know about the Eclipse EGit tool in the
 
 #### sample applications
 
-As you develop your new operator, you will undoubtedly also develop some small SPL applications for your own testing.  Those test applications will be helpful to other developers who will use your operator.  We encourage you to include them in your repository as sample applications.
+As you develop new functionality within a toolkit, you will undoubtedly also develop some small SPL applications for your own testing.  Those test applications will be helpful to other developers who will use your operator.  We encourage you to include them in the repository as sample applications.
 
-We suggest that you create additional SPL projects for your sample applications, separate from the project that contains your new operator.  When SPL developers download your toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
+We suggest that you create additional SPL projects for any sample applications, separate from the main project that contains the toolkit.  When SPL developers download the toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
 
-Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `MyNewOperatorSample` in the namespace `com.ibm.streamsx.mynew.sample`.  When you add this project to your repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
+Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `JDBCInsertSample` in the namespace `com.ibm.streamsx.jdbc.sample`.  When you add this project to the repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556854/196fe210-b6e3-11e3-94a4-ac94940c135a.png)
 
-When you click 'Finish' on this dialog, Eclipse will move the directory containing your test project into the 'samples' directory of your repository's 'root'.  As with your toolkit project, you won't notice this change in the 'Project Explorer' view, but you will see it in the 'Git Repositories' view, like this:
+When you click 'Finish' on this dialog, Eclipse will move the directory containing the test project into the 'samples' directory of the repository's 'root'.  As with the toolkit project, you won't notice this change in the 'Project Explorer' view, but you will see it in the 'Git Repositories' view, like this:
 
 ![image](https://cloud.githubusercontent.com/assets/4257805/2556863/1ccfb006-b6e4-11e3-986a-b0ffd4deb6c9.png)
 
