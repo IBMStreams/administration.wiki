@@ -125,7 +125,7 @@ You'll find more than you ever wanted to know about the Eclipse EGit tool in the
 
 As you develop new functionality within a toolkit, you will undoubtedly also develop some small SPL applications for your own testing.  Those test applications will be helpful to other developers who will use your operator.  We encourage you to include them in the repository as sample applications.
 
-We suggest that you create additional SPL projects for any sample applications, separate from the main project that contains the toolkit.  When SPL developers download the toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
+We suggest that you create additional SPL projects for sample applications, separate from the SPL project that contains the toolkit's functions and operators.  When SPL developers download the toolkit into their workspaces, Eclipse will allow them to choose which projects projects to import, and which to skip.
 
 Continuing our previous example, let's assume that you have developed a sample application in an SPL project named `JDBCInsertSample` in the namespace `com.ibm.streamsx.jdbc.sample`.  When you add this project to the repository, enter 'samples' in the 'Path within repository' field of the 'Configure Git Repository' dialog, like this:
 
@@ -159,7 +159,7 @@ The version number is set to `1.0.0` automatically when you create a new SPL pro
 
 This convention follows the [OSGi Semantic Versioning](http://www.osgi.org/wiki/uploads/Links/SemanticVersioning.pdf) definitions (see page 7), slightly modified for SPL project context.
 
-Sample applications in their own SPL projects have their own version numbers, independent of the project containing the toolkit's functions and operators. Their versions should follow the same convention.
+SPL projects containing sample applications have their own version numbers, independent of the SPL project containing the toolkit's functions and operators. Their versions should follow the same convention.
 
 *** 
 
