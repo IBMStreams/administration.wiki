@@ -8,5 +8,6 @@ This helps developers be more productive as operators have a consistent look and
 
 # Documentation
 * Document any operator and its parameters. As the developer you may understand what it does, other folks won't unless it's well documented. SPLDOC is the preferred mechanism.
+
 # Operator Parameters
 * Parameters that represent time usually have units of seconds and have SPL type `float64`.
