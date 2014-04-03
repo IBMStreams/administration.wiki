@@ -1,0 +1,36 @@
+_[Note: throughout this document, "you" refers to the set of people with push permissions on a particular repository.]_
+
+This document describes how to setup and keep updated a web page describing your IBMStreams toolkit.  
+
+## Creating an initial web page
+GitHub makes it very easy to create a web page for your project.  There are directions here <a href="https://pages.github.com/">here</a> for creating an initial project page, however, you may not have the permissions necessary to access the repository settings.  In that case, ask in an issue for the initial web page to be created. 
+
+The web content is stored in the gh-pages branch of your repository.  When the the gh-pages branch is initially created by the process above, an index.html file is also created.  The gh-pages branch does NOT contain any of your code.
+
+After the index.html file is created, you'll want to edit it to replace the boilerplate text with text of your own.  
+_Need directions & screenshots here....git checkout gh-pages, edit, commit, git push origin gh-pages_
+
+## Adding SPLDoc to your web page
+
+You will probably want to have you web page link to SPL doc for your operators.  To make the process of updating that easier, you can use the `webUpdate.pl` script (currently found in the streams.inet repository).  
+
+Run the script from your repository on the master branch via
+    webUpdate.pl --createTempRepository --push
+The script will then:
+* run the spldoc target in your top-level build file
+* clone a copy of your repository in '/tmp'
+* change branch of the '/tmp/streamsx.abc' to 'gh-pages'
+* search through all directories in the repository (samples and toolkit) to find spldoc, and copy from your current directory to the 'gh-pages' branch
+* make an update to the samples list in index.html as described below
+* commit any changes
+* push the gh-pages changes to the gh-pages branch
+* delete the '/tmp/streamsx.abc' directory
+
+The result is that your spl doc will be updated.  
+### Updating the samples list
+You will need to explicitly edit your index.html to point to your toolkit documentation.  (See the (streamsx.inet index.html)[https://github.com/IBMStreams/streamsx.inet/blob/gh-pages/index.html]
+
+To make it easier to maintain the list of samples, the `updateWeb.pl` script will automatically generate a list of samples with links to their documentation.  To do this, add a line `<!-- BEGIN SAMPLE LIST -->` and `<!-- END SAMPLE LIST -->`.  The lines between these will be replaced with a list of the samples found. 
+
+### More on updateWeb.pl
+Instead of specifying `--createTempRepository` you may specify on the command line and already created repository.  The script will attempt to checkout gh-pages in that branch.  This can run into errors if the checkout of gh-pages fails.  
