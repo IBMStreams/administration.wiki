@@ -1,6 +1,6 @@
 _[Note: throughout this document, "you" refers to the set of people with push permissions on a particular repository.]_
 
-This document describes how to setup and keep updated a web page describing your IBMStreams toolkit.  
+This document describes how to setup and keep updated a web page describing your IBMStreams toolkit.  It is currently in draft form; [discuss here](https://github.com/IBMStreams/toolkits/issues/23), but feel free to edit.
 
 ## Creating an initial web page
 GitHub makes it very easy to create a web page for your project.  There are directions here <a href="https://pages.github.com/">here</a> for creating an initial project page, however, you may not have the permissions necessary to access the repository settings.  In that case, ask in an issue for the initial web page to be created. 
@@ -28,7 +28,7 @@ The script will then:
 
 The result is that your spl doc will be updated.  
 ### Updating the samples list
-You will need to explicitly edit your index.html to point to your toolkit documentation.  (See the (streamsx.inet index.html)[https://github.com/IBMStreams/streamsx.inet/blob/gh-pages/index.html]
+You will need to explicitly edit your index.html to point to your toolkit documentation.  (See the [streamsx.inet index.html](https://github.com/IBMStreams/streamsx.inet/blob/gh-pages/index.html))
 
 To make it easier to maintain the list of samples, the `updateWeb.pl` script will automatically generate a list of samples with links to their documentation.  To do this, add a line `<!-- BEGIN SAMPLE LIST -->` and `<!-- END SAMPLE LIST -->`.  The lines between these will be replaced with a list of the samples found. 
 
