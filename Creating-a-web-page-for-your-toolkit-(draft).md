@@ -15,7 +15,9 @@ _Need directions & screenshots here....git checkout gh-pages, edit, commit, git 
 You will probably want to have you web page link to SPL doc for your operators.  To make the process of updating that easier, you can use the `webUpdate.pl` script (currently found in the streams.inet repository).  
 
 Run the script from your repository on the master branch via
-    webUpdate.pl --createTempRepository --push
+```
+webUpdate.pl --createTempRepository --push
+```
 The script will then:
 * run the spldoc target in your top-level build file
 * clone a copy of your repository in '/tmp'
