@@ -23,6 +23,8 @@ The IBMStreams repositories are hosted by [GitHub](https://github.com/), and pro
 ***
 #### create a GitHub account
 
+_Note: You can skip this step if you just want to create a copy for yourself and do not plan to contribute any changes._
+
 You will need a [GitHub](https://github.com/) account to use IBMStreams.  If you already have one, you can use it, or if not, you can create one for free.
 
 You will need a Secure Shell (SSH) **public/private key pair** for your GitHub account.  If you already have SSH keys on your machine, perhaps created by the ["First Steps"](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.install-admin.doc/doc/ibminfospherestreams-install-first-steps-application.html) application when you installed InfoSphere Streams, you can use them with GitHub.  If you do not already have SSH keys, you should create them now before proceeding.  Follow these instructions to [create SSH keys on your machine](http://pic.dhe.ibm.com/infocenter/streams/v3r2/topic/com.ibm.swg.im.infosphere.streams.cfg.doc/doc/ibminfospherestreams-user-configuring-secureshellaccess.html) using a Linux command prompt.
