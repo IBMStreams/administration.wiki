@@ -1,6 +1,6 @@
 If you use Streams Studio to develop your toolkits and applications, you will want to use the Eclipse Git tool (EGit) to share your source code in IBMStreams repositories.  This page offers step-by-step instructions for doing that.
 
-_Note: This page is a work in progress.  Comments, criticisms, additions, and alternatives are all welcome._
+_Note: This page is a work in progress.  Comments, criticisms, additions, and alternatives are all welcome._  Discussion is [here](https://github.com/IBMStreams/toolkits/issues/24).
 
 ***
 #### understanding how Git works
