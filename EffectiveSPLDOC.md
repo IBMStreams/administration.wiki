@@ -21,10 +21,12 @@ For any function create the function with an empty body and document its behavio
 ## Operators
 Describe what the operator does in detail, think about edge cases as well as the common case. These items are especially important:
 
-* When does the operator submit a tuple, including details of what drives each individual tuple.
+* When does the operator submit a tuple or punctuation mark, including details of what drives each individual tuple.
     * Example: _JDBCSelect submits a tuple for each row returned from the SQL SELECT statement._ 
     * Example: _Functor submits a tuple for each input tuple if evaluation of the filter condition is true._
 * What is the content of the submitted tuple, including explicitly stating the values for attributes not explicitly set.
     * Example: _the submitted output tuple attributes are set from parameters in the HTTP POST body. Any named parameter in he POST body is used to set the tuple attribute with an identical name. Any parameter without a matching attribute is ignored. Attributes without matching parameters are set to their SPL default._
 * When integrating with an external system or embedded library, explicitly define the _data model_. This is a description of how tuples are converted and from the non-Streams representation, e.g. how tuples are converted into rows in a database, or from a HTTP POST body into a tuple. This will include detailed information on type conversion.
     * This might require an explicit table showing type mapping, e.g. _SQL `TIME` is converted to a SPL `timestamp` with the date portion set to the current day._
+* How does the operator process incoming tuples and punctuation. Be explicit on how each tuple is handled, what actions are being performed for each tuple.
+    * Example: _For each input tuple JDBCInsert inserts a row in the database table. The contents of the row are set from the tuple's attributes as follows ..._
