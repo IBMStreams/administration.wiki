@@ -30,3 +30,7 @@ Describe what the operator does in detail, think about edge cases as well as the
     * This might require an explicit table showing type mapping, e.g. _SQL `TIME` is converted to a SPL `timestamp` with the date portion set to the current day._
 * How does the operator process incoming tuples and punctuation. Be explicit on how each tuple is handled, what actions are being performed for each tuple.
     * Example: _For each input tuple JDBCInsert inserts a row in the database table. The contents of the row are set from the tuple's attributes as follows ..._
+
+## Continued Improvement
+A toolkit's documentation most likely can always be improved, to add more detail or clarifications. These are indications the SPLDOC can be improved:
+* Questions from users on how to use an operator or function
