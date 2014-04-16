@@ -1,4 +1,4 @@
-_Note: This is a draft page and in under discussion.  Consider this as version 0.1_
+_Note: This is a draft page and in under discussion in [issue #35](https://github.com/IBMStreams/toolkits/issues/35). Consider this page as version 0.1_
 
 ##I'd like to propose a new toolkit
 
