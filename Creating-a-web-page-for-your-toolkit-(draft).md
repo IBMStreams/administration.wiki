@@ -8,15 +8,14 @@ GitHub makes it very easy to create a web page for your project.  There are dire
 The web content is stored in the gh-pages branch of your repository.  When the the gh-pages branch is initially created by the process above, an index.html file is also created.  The gh-pages branch does NOT contain any of your code.
 
 After the index.html file is created, you'll want to edit it to replace the boilerplate text with text of your own.  
-_Need directions & screenshots here....git checkout gh-pages, edit, commit, git push origin gh-pages_
 
 ## Adding SPLDoc to your web page
 
-You will probably want to have you web page link to SPL doc for your operators.  To make the process of updating that easier, you can use the `webUpdate.pl` script (currently found in the streams.inet repository).  
+You will probably want to have you web page link to SPL doc for your operators.  To make the process of updating that easier, you can use the `updateWeb.pl` script (currently found in the streams.inet repository).  
 
 Run the script from your repository on the master branch via
 ```
-webUpdate.pl --createTempRepository --push
+updateWeb.pl --createTempRepository --push
 ```
 The script will then:
 * run the spldoc target in your top-level build file
@@ -30,7 +29,7 @@ The script will then:
 
 The result is that your spl doc will be updated.  
 
-If you want to run the script but not push your changes, specify the `--nodeleteTemp` option, eg `webUpdate.pl --createTempRepository --nodeleteTemp` 
+If you want to run the script but not push your changes, specify the `--nodeleteTemp` option, eg `updateWeb.pl --createTempRepository --nodeleteTemp` 
 
 It will leave a clone of the repository, with the branch set to gh-pages, in `/tmp`.  For example, on streamsx.inet, the `/tmp/streamsx.inet` directory will contain the all the web artifacts.
 
@@ -41,7 +40,7 @@ You will need to explicitly edit your index.html to point to your toolkit docume
 To make it easier to maintain the list of samples, the `updateWeb.pl` script will automatically generate a list of samples with links to their documentation.  To do this, add a line `<!-- BEGIN SAMPLE LIST -->` and `<!-- END SAMPLE LIST -->`.  The lines between these will be replaced with a list of the samples found. 
 
 ### More on updateWeb.pl
-Instead of specifying `--createTempRepository` you may specify on the command line a second, already created clone of the same repository (eg, `webUpdate.pl $HOME/web-repos/streamsx.abc`).  In this mode, you'll have one clone set to the master branch (ie, where you usually do your work), and you'll create a second clone just for updating the web page.   To create this clone, use the exact same URL and the process as you used to create your normal working copy.  For the command above, the user has created a `web-repos` directory under their home directory and run `git clone <urlForStreamsx.abc>` in that directory.
+Instead of specifying `--createTempRepository` you may specify on the command line a second, already created clone of the same repository (eg, `updateWeb.pl $HOME/web-repos/streamsx.abc`).  In this mode, you'll have one clone set to the master branch (ie, where you usually do your work), and you'll create a second clone just for updating the web page.   To create this clone, use the exact same URL and the process as you used to create your normal working copy.  For the command above, the user has created a `web-repos` directory under their home directory and run `git clone <urlForStreamsx.abc>` in that directory.
 
 Run the script from the clone where you usually do your work (ie, NOT the 'web-repos/streamx.abc') 
 
@@ -53,4 +52,6 @@ Other options:
 * `--push`: push update.  Required if --createTempRepository is specified.
 * `--nopush`: do not push the files (default)
 
-The script supports other 
+### Automatically updating web pages
+
+If you have a system like Jenkins that polls the repository, you can set it to automatically update the web pages on a successful build.
