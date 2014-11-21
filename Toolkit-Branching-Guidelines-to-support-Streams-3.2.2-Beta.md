@@ -1,10 +1,10 @@
 Streams 3.2.2 beta was made available a few weeks ago.
 
 Some of the toolkits have been updated to support this beta. The toolkits include:
-com.ibm.streamsx.hbase
-com.ibm.streamsx.mesesaging
-com.ibm.streamsx.hdfs
-com.ibm.streamsx.inet
+* com.ibm.streamsx.hbase
+* com.ibm.streamsx.mesesaging
+* com.ibm.streamsx.hdfs
+* com.ibm.streamsx.inet
 
 We followed these guidelines when supporting the latest release of Streams.
 
