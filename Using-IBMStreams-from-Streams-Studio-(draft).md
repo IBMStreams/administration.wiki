@@ -72,3 +72,12 @@ When you click 'Finish', EGit will copy the IBMStreams repository into your loca
 _Note:_ Git creates a directory named `$HOME/git` on your machine and keeps cloned repository directories and files there.  EGit puts links to them in your Eclipse workspace.  You may find this confusing if you are accustomed to looking at your Eclipse workspace directory with Linux tools such as Nautilus, but it all works out.  That's the magic of Git.
 
 ***
+#### Using Maven
+
+Many of the IBMStreams toolkits have dependencies on other open source projects.  To manage these dependencies, we use [Apache Maven](http://maven.apache.org/).  Each of the toolkits that uses maven in this way has a pom.xml file listing the packages it depends on.  For these toolkits, the toolkit build calls Apache Maven.  
+
+In order the the maven to be successfully invoked:
+1.  Install Maven
+1.  Once Maven is installed, before building, export M2_HOME="Mavin_Install_Location"
+
+If you rely on StreamsStudio to build your toolkit, you'll generally need to manually run `ant maven-deps` in your toolkit directory (the one with `pom.xml`) to download the necessary files.  They'll appear in `opt/downloaded`.  You can then add those files to your StreamsStudio classpath.  
