@@ -19,6 +19,7 @@ We followed these guidelines when supporting the latest release of Streams.
 In some cases, you may want to use an older branch.  For example, since Streams 3.2.2 isn't out as I'm writing this, if you want one of these toolkits, you likely need the Streams 3.2.1 branch.
 
 From the command line:
+
 1.  Clone the repository.
 1.  After cloning the repository, change directory into your local copy, and enter `git checkout streams_3.2.1`.
 1.  Build and use the toolkit as described [here](https://github.com/IBMStreams/administration/wiki/Building-and-using-a-toolkit-that-uses-Maven-to-handle-dependencies).
