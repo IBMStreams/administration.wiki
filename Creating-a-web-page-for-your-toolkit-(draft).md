@@ -13,6 +13,8 @@ After the index.html file is created, you'll want to edit it to replace the boil
 
 You will probably want to have you web page link to SPL doc for your operators.  To make the process of updating that easier, you can use the `updateWeb.pl` script (currently found in the streams.inet repository).  
 
+This script calls ant targets, and so it assumes that there is a top-level [build.xml](https://github.com/IBMStreams/streamsx.inet/blob/master/build.xml) similar to the one in streamsx.inet.  That build file is fairly generic, so you should be able to copy it and make only a few changes and have it work for your project. You'll also need a build.xml in your toolkit directory itself.  
+
 Run the script from your repository on the master branch via
 ```
 updateWeb.pl --createTempRepository --push
