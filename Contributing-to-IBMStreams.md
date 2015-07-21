@@ -1,5 +1,3 @@
-_Note: This is a draft page and in under discussion in [issue #35](https://github.com/IBMStreams/toolkits/issues/35). Consider this page as version 0.1_
-
 ###I'd like to propose a new toolkit
 
 The process is outlined [process.md](https://github.com/IBMStreams/administration/blob/master/process.md) in the toolkit repository.  In short, propose your toolkit in [in an issue](https://github.com/IBMStreams/administration/issues/new) in the toolkit repository.  Try to give enough information to evaluate the proposed toolkit.  The discussion will happen there.
