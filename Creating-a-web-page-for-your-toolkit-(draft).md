@@ -20,7 +20,7 @@ Run the script from your repository on the master branch via
 updateWeb.pl --createTempRepository --push
 ```
 The script will then:
-* run the spldoc target in your top-level build file
+* run the `spldoc` target in your top-level build file.  This target should make documents.
 * clone a copy of your repository in '/tmp'
 * change branch of the '/tmp/streamsx.abc' to 'gh-pages'
 * search through all directories in the repository (samples and toolkit) to find spldoc, and copy from your current directory to the 'gh-pages' branch
