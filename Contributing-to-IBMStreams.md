@@ -12,7 +12,7 @@ Go ahead!  If it's a change that you think requires discussion, please create an
 
 ### I have a sample I want to share
 
-Small sample applications go to the [samples](https://github.com/IBMStreams/samples) repository.   If you have a sample to contribute, fork the sample repository, add your sample, and issue a pull request.
+Small sample applications go to the [samples](https://github.com/IBMStreams/samples) repository.   If you have a sample to contribute, fork the sample repository, add your sample, and issue a pull request.  If you are not sure whether your application should go into samples or not, open an issue in the administration repository. 
 
 ### I have an demo I want to share
 
