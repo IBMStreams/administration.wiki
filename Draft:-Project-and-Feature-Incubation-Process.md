@@ -20,7 +20,7 @@ A production project is a project that has matured enough where it is ready for 
 * Project must have an official website that contains information and documentation of the project (e.g. github.io pages)
 
 <h3> Feature Integration in Production Project </h3>
-Feature integration into the master branch will need to be more tightly controlled compared to incubation project.  This ensures that the production project will remain stable, and does not break existing production clients.
+Feature integration into the master branch will be more tightly controlled compared to incubation project.  This ensures that the production project will remain stable, and does not break existing production clients.
 
 In each of the production project, committers may set up an incubation branch where major features will be developed.  Committers are free to deliver changes to the incubation branch as they see fit.  To allow others to try out the features and also to gather feedback, pre-release builds can be made available from the incubation branch.
 
