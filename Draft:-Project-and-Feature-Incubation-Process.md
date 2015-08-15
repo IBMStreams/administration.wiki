@@ -25,6 +25,8 @@ In each of the production project, committers may set up an incubation branch wh
 
 Major Feature will be integrated from the incubation branch to master branch when it is stable.  To integrate major feature into the master branch, a committer will open an issue in the project and initiate an integration vote. Project committers will vote on the integration.  If there is sufficient number of +1 votes, then the feature can be integrated into the main branch.  Otherwise, committers should work together to resolve any concerns or issues with the feature.
 
+Minor features or bug fixes can be made directly to the main branch without the approval process. 
+
 <h2>From Incubation Project to Production Project </h2>
 To graduate from incubation to production project, project committers will:
 * Open an issue in the IBM Streams Administration Repository 
