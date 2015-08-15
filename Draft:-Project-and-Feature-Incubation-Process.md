@@ -15,4 +15,18 @@ A production project is a project that has matured enough where it is ready for 
 * Project must be officially tested (functional, stress, performance tests, etc.)
 * Project must have instructions on how to get started with development and contributing to project
 
+Feature integration into the master branch will need to be more tightly controlled compared to incubation project.  This ensures that the production project will remain stable, and does not break existing production clients.
 
+In each of the production project, committers may set up an incubation branch where major features will be developed.  Committers are free to deliver changes to the incubation branch as they see fit.  To allow others to try out the features and also to gather feedback, pre-release builds can be made available from the incubation branch.
+
+Major Feature will be integrated from the incubation branch to master branch when it is stable.  To integrate major feature into the master branch, a committer will open an issue in the project and initiate an integration vote. Project committers will vote on the integration.  If there is sufficient number of +1 votes, then the feature can be integrated into the main branch.  Otherwise, committers should work together to resolve any concerns or issues with the feature.
+
+<h2>From Incubation Project to Production Project </h2>
+To graduate from incubation to production project, project committers will:
+* Open an issue in the IBM Streams Administration Repository 
+* In the issue, describe how the project has met the Production Project criteria
+* Managing Committee members will review the proposal and vote
+* If there are enough +1 votes, then the project can graduate to become production project.
+
+<h2>Tagging Projects<h2>
+For each project, we will add a tag on the project page to identify if the project is in incubation or production phase.
