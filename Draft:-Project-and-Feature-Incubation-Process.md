@@ -24,7 +24,7 @@ A production project is a project that has matured enough where it is ready for 
 Feature integration into the master branch will be more tightly controlled compared to incubation project.  This ensures that the production project will remain stable, and does not break existing production clients.
 
 In each of the production project, committers may set up an incubation branch where major features will be developed.  Committers are free to deliver changes to the incubation branch as they see fit.  To allow others to try out the features and also to gather feedback, pre-release builds can be made available from the incubation branch.
-**[I assume there can be multiple branches for feature incubation, rather than a single one "the incubation branch"]**
+**[I assume there can be multiple branches for feature incubation, rather than a single one "the incubation branch", maybe just call them feature branches.]**
 
 Major Feature will be integrated from the incubation branch to master branch when it is stable.  To integrate major feature into the master branch, a committer will open an issue in the project and initiate an integration vote. Project committers will vote on the integration.  If there is sufficient number of +1 votes, then the feature can be integrated into the main branch.  Otherwise, committers should work together to resolve any concerns or issues with the feature.
 
