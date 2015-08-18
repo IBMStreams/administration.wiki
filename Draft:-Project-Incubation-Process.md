@@ -1,4 +1,4 @@
-IBM Streams Projects will have the following process for project and feature incubation.
+IBM Streams Projects will have the following process for project Incubation.
 
 There are two types of projects:
 * Incubation Project - projects that are new and working towards graduating to production project. 
