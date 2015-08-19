@@ -15,6 +15,7 @@ An IBMStreams project is a project that has matured enough where it has proven t
 * Project has been officially tested (functional, stress, performance tests, etc.)
 * Project has instructions on how to get started with development and contributing to project.
 * Project has an official website that contains information and documentation of the project (e.g. github.io pages)
+* Project is encouraged to have a clear release plan
 * Project must have at least one active committer - where committer actively work on new features and/or provide support to the project.
 
 <h2>From Incubation Project to Production Project </h2>
