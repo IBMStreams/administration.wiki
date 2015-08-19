@@ -18,7 +18,7 @@ An IBMStreams project is a project that has matured enough where it has proven t
 * Project is encouraged to have a clear release plan
 * Project must have at least one active committer - where committer actively work on new features and/or provide support to the project.
 
-<h2>From Incubation Project to Production Project </h2>
+<h2>From Incubation Project to IBMStreams Project </h2>
 To graduate from incubation to production project, project committers will:
 * Open an issue in the IBM Streams Administration Repository 
 * In the issue, describe how the project has met criteria to graduate from incubation.
