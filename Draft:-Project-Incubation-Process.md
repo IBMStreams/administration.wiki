@@ -9,7 +9,7 @@ When a new project is first created, the project will be in incubation phase.
 
 <h2>IBMStreams Project</h2>
 An IBMStreams project is a project that has matured enough where it has proven to be viable.  To graduate from incubation, project needs to demonstrate the following:
-* Project have at least one stable release (not pre-release)
+* Project have at least one stable release (not pre-release), and follows semantic versioning (http://semver.org/)
 * Project is properly documented
 * Project has samples and instructions to help clients get started easily
 * Project has been sufficiently tested (functional, stress, performance tests, etc.)
