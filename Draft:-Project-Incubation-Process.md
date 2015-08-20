@@ -1,7 +1,7 @@
 IBM Streams Projects will have the following process for project Incubation.
 
 There are two types of projects:
-* Incubation Project - projects that are new and working towards graduating to production project. 
+* Incubation Project - projects that are new and working towards graduating to IBMStreams project. 
 * IBM Streams Project - projects that have matured and has proven to be viable
 
 <h2>Incubation Project</h2>
@@ -19,11 +19,11 @@ An IBMStreams project is a project that has matured enough where it has proven t
 * Project must have at least one active committer - where committer actively work on new features and/or provide support to the project.
 
 <h2>From Incubation Project to IBMStreams Project </h2>
-To graduate from incubation to production project, project committers will:
+To graduate from incubation to IBMStreams project, project committers will:
 * Open an issue in the IBM Streams Administration Repository 
 * In the issue, describe how the project has met criteria to graduate from incubation.
 * Managing Committee members will review the proposal and vote
 * If there are enough +1 votes, then the project can graduate to graduate from incubation to IBMStreams project.
 
 <h2>Tagging Projects</h2>
-For each project, we will add a tag on the project page to identify if the project is in incubation or production phase.
+For each project, we will add a tag on the project page to identify if the project is in incubation phase.
