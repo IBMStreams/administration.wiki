@@ -2,7 +2,7 @@
 
 This page is intended to provide guidance to those of you wanting to write tests for the Streams operators you contribute to GitHub.  It describes a useful pattern to build an individual test using two examples from IBMStreams repositories.  Then it points to two examples of test suites in IBMStreams that you could modify and use your own testing needs. 
 
-Note that there's no official support on anything described here.
+Note that there's no official support on anything described here; this page is merely surveying what is in use.
 
 ## Self-checking Streams applications
 
