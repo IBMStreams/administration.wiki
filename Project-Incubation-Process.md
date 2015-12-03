@@ -22,6 +22,7 @@ An IBMStreams project is a project that has matured enough where it has proven t
 To graduate from incubation to IBMStreams project, project committers will:
 * Open an issue in the IBM Streams Administration Repository 
 * In the issue, describe how the project has met criteria to graduate from incubation.
+  * It is recommended to have a `GRADUATION_STATUS.md` file at the root of the project to maintain status, copied from : https://github.com/IBMStreams/administration/blob/master/TEMPLATE_GRADUATION_STATUS.md
 * Managing Committee members will review the proposal and vote
 * If there are enough +1 votes, then the project can graduate to graduate from incubation to IBMStreams project.
 
