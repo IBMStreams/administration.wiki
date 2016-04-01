@@ -18,8 +18,8 @@ Upon a request, a release proposal will be made. In the release proposal, we wil
 Testing will be done on the build. But additional help on testing is always welcome.
 
 When a release is ready, we will:
-
 * Document test status in the issue, indicating what tests are done, and if there is any issues found.
+* Seek a +1 vote from at least one other committers - Committers check to make sure everything is in-place.
 * Tag the code for the release
 * Publish the release
 * Update SPLDoc with latest if APIs has been changed or updated.
