@@ -11,7 +11,7 @@ Upon a request, a release proposal will be made. In the release proposal, we wil
 * Toolkit Version
 * Supported Streams version
 * Release Notes to document What's New and Changed
-* We will build the release based on the proposal information. Toolkit may following the Toolkit Versioning Guidelines as documented by IBMStreams Administration project.
+* We will build the release based on the proposal information. Toolkit may follow the Toolkit Versioning Guidelines as documented by IBMStreams Administration project.
 
 Testing will be done on the build. But additional help on testing is always welcome.
 
