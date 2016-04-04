@@ -24,7 +24,7 @@ To graduate from incubation to IBMStreams project, project committers will:
 * In the issue, describe how the project has met criteria to graduate from incubation.
   * It is recommended to have a `GRADUATION_STATUS.md` file at the root of the project to maintain status, copied from : https://github.com/IBMStreams/administration/blob/master/TEMPLATE_GRADUATION_STATUS.md
 * Managing Committee members will review the proposal and vote
-* If there are enough +1 votes, then the project can graduate to graduate from incubation to IBMStreams project.
+* If there are enough +1 votes, then the project can graduate from incubation to IBMStreams project.
 
 <h2>Tagging Projects</h2>
 For each project, we will add a tag on the project page to identify if the project is in incubation phase.
