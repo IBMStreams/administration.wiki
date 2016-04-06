@@ -11,3 +11,6 @@ In IBMStreams Toolkit Version Guideline:
   2. If the toolkit contains significant new functions, but it will continue to be compatible with previous version, bumb the 2nd digit
   3. If the toolkit contains incompatible changes, bump the first digit.
 * Each toolkit repository should document their versioning strategy or simply refer to the wiki if they decide to follow this guideline.
+
+Note: This follows the IBM Streams guidelines for toolkit versioning.
+* http://www.ibm.com/support/knowledgecenter/SSCRJU_4.0.0/com.ibm.streams.dev.doc/doc/versioningguidelines.html?lang=en
