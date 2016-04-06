@@ -2,7 +2,7 @@
 
 Proposal is being discussed in [issue #5](https://github.com/IBMStreams/toolkits/issues/5)
 
-It is the toolkit's committers team's decision on how to version and maintain their toolkits. It is highly recommended that a toolkit project follow the semantic versioning guidelines. Following this guideline is a requirement for a project to graduate from incubation.
+It is the toolkit's committers team's decision on how to version and maintain their toolkits. It is highly recommended that a toolkit project follow the [semantic versioning guidelines](http://semver.org/). Following this guideline is a requirement for a project to graduate from incubation.
 
 In IBMStreams Toolkit Version Guideline:
 * 2 releases with different code should not have the same version number.
