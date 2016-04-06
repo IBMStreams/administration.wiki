@@ -2,18 +2,12 @@
 
 Proposal is being discussed in [issue #5](https://github.com/IBMStreams/toolkits/issues/5)
 
-and is now documented as a section in 
+It is the toolkit's committers team's decision on how to version and maintain their toolkits. It is highly recommended that a toolkit project follow the semantic versioning guidelines. Following this guideline is a requirement for a project to graduate from incubation.
 
-https://github.com/IBMStreams/toolkits/wiki/proposal-for-IBMStreams-repository-guidelines
-
-***
-
-
-Should there be guidelines for how toollkits handle version numbers? It's probably tied into how releases are done, which may be up to each toolkit project, but recently while working on a Streams application ensuring people had the same toolkit was an issue, it would have been helped by a clear toolkit version policy.
-
-Some options:
-* Bump the last version number on each commit? (e.g. the next commit in streamsx.inet takes it from 1.0.0 to 1.0.1) 
-* "odd numbers" in either of the last two positions indicate "in process development", not released, so for example 1.0.7 is under development and might have multiple commits and the next bug fix release might be 1.0.8. Thus toolkit users are encouraged to take only "even" versions. 
-
-Concerns:
-* If you bump on every commit, option (1) is going to result in lots of versions.  Would you bump on a spelling change?  Error message fix?  Update to sample or test?
+In IBMStreams Toolkit Version Guideline:
+* 2 releases with different code should not have the same version number.
+* A toolkit version contains 3 digits. Changes to each of the digits represent what are changed in the toolkit. The assumption we make here is that user will specify dependencies like this in their applications: [1.0.0, 2.0.0) - i.e. from 1.0.0 to 2.0.0 (exclusive)
+1) If the toolkit only contains minor fixes, bump the 3rd digit.
+2) If the toolkit contains significant new functions, but it will continue to be compatible with previous version, bumb the 2nd digit
+3) If the toolkit contains incompatible changes, bump the first digit.
+* Each toolkit repository should document their versioning strategy or simply refer to the wiki if they decide to follow this guideline.
