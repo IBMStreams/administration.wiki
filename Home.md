@@ -1,7 +1,7 @@
 Welcome to the toolkits wiki!
 
 ### Some pages to get you started:
-* [[IBMStreams repository guidelines|proposal for IBMStreams repository guidelines]].
+* [[IBMStreams repository guidelines|IBMStreams repository guidelines]].
 * [[Using IBMStreams from Streams Studio|Using IBMStreams from Streams Studio]].
 
 
