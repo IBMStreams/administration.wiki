@@ -167,6 +167,7 @@ The major steps are:
 
 An example of the Messages class that uses the ResourceBundle class to fetch the message text is implemented in streamsx.messaging toolkit:
 https://github.com/IBMStreams/streamsx.messaging/blob/master/com.ibm.streamsx.messaging/impl/java/src/com/ibm/streamsx/messaging/i18n/Messages.java
+
 You find the details in the example, how to format the message and how to handle message parameters.
 
 You find the detailed description in Java tutorial:
