@@ -48,28 +48,39 @@ An example of the message implementation is the *Localization* sample, that is i
 directory
 
 #  Java resources
-Java resources use the java specific globalization process. The toolkits implement the **.properties** files in the class path of java code, for example:
+Java resources use the java specific globalization process. This description is one of the possible java solutions. 
+
+Many toolkits implement the **.properties** files in the class path of java code to specify the NL resource properties, for example:
 
     <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages.properties
 
-The different languages are separated by file name extension, for example:
+The different languages are separated by file name decoration, for example:
 
     <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_en_US.properties
     <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_es_ES.properties
 
-The properties file must specify the message format handling that will be processed by the *MessageFormat* class. The most used settings, that are used by the *PropertyResourceBundles*:
+The properties file must specify the message format handling that will be processed by the *MessageFormat* class. The most used settings, that toolkits specify to be used by the *ResourceBundle* class:
 
-# NLS_MESSAGEFORMAT_VAR
-# NLS_ENCODING=UNICODE
+    # NLS_MESSAGEFORMAT_VAR
+    # NLS_ENCODING=UNICODE
 
 The input parameter value, that must be part of the message, is indexed from 0 and formatted in curly braces, for example {0}.
-The single quote must be redoubled from **'**  to **''**.
+The single quote must be redoubled from a single quote **'**  to 2 single quotes **''**.
 
 The example of the Messages_en_US.properties file:
 
-# NLS_MESSAGEFORMAT_VAR
-# NLS_ENCODING=UNICODE
-#
-# com.ibm.streamsx.my_toolkit.i18n      MSG001 - MSG199
-#
-THE_ERROR_MESSAGE_EXAMPLE=MSG001E The application stopped on following ''{0}'' input parameter.
+    # NLS_MESSAGEFORMAT_VAR
+    # NLS_ENCODING=UNICODE
+    #
+    # com.ibm.streamsx.my_toolkit.i18n      MSG001 - MSG199
+    #
+    THE_ERROR_MESSAGE_EXAMPLE=MSG001E The following file cannot be found: ''{0}''
+    THE_INFO_MESSAGE_EXAMPLE=MSG002I The application finished successful.
+
+# How to fetch the message
+The **XLF** resources supports SPL, perl and C/C++ interfaces.
+The **.properties** resources support java interface. If you need the same message in SPL and in java then you must specify the message twice by using the same message text.
+
+## XLF resources
+You find the detailed description in IBM Knowledge Center:
+https://www.ibm.com/support/knowledgecenter/en/SSCRJU_4.2.0/com.ibm.streams.dev.doc/doc/globalizationsample.html
