@@ -22,12 +22,18 @@ The message ID is the unique identifier that is a global resource in the IBM Str
 #  XLF resources
 Each resource file needs an entry in the info.xml file. One of them, usual the English, must have the default attribute.
 The XLF file must be located in the following sub-folder of the toolkit directory:
-    &lt;toolkit-directory&gt;impl/nl/<language>/
+
+    &lt;toolkit-directory&gt;/impl/nl/&lt;language&gt;/
+
 The **spl-make-toolkit** tool uses references from the info.xml, to generate a header file (.h), a perl module (.pm) and a binary data file (.dat) from the resource files.
 The binary data file is located to directory:
-    <toolkit-directory>impl/nl/
+
+    &lt;toolkit-directory&gt;/impl/nl/
+
 The perl module and the header file are located to directory:
-    <toolkit-directory>impl/nl/include
+
+    &lt;toolkit-directory&gt;/impl/nl/include
+
 The details are described in IBM Knowledge Center:
 https://www.ibm.com/support/knowledgecenter/en/SSCRJU_4.2.0/com.ibm.streams.dev.doc/doc/creatingatoolkitforglobalization.html
 
