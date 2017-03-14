@@ -25,12 +25,18 @@ The XLF file must be located in the following sub-folder of the toolkit director
 
     <toolkit-directory>/impl/nl/<language>/
 
+The different languages are separated by directories, for example:
+
+    <toolkit-directory>/impl/nl/en_US/Resources.xlf
+    <toolkit-directory>/impl/nl/es_ES/Resources.xlf
+
 The **spl-make-toolkit** tool uses references from the info.xml, to generate a header file (.h), a perl module (.pm) and a binary data file (.dat) from the resource files.
-The binary data file is located to directory:
+
+The binary data file is located in directory:
 
     <toolkit-directory>/impl/nl/
 
-The perl module and the header file are located to directory:
+The perl module and the header file are located in directory:
 
     <toolkit-directory>/impl/nl/include
 
@@ -40,3 +46,30 @@ https://www.ibm.com/support/knowledgecenter/en/SSCRJU_4.2.0/com.ibm.streams.dev.
 An example of the message implementation is the *Localization* sample, that is installed in the
     $STREAMS_INSTALL/samples/spl/features/Localization
 directory
+
+#  Java resources
+Java resources use the java specific globalization process. The toolkits implement the **.properties** files in the class path of java code, for example:
+
+    <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages.properties
+
+The different languages are separated by file name extension, for example:
+
+    <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_en_US.properties
+    <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_es_ES.properties
+
+The properties file must specify the message format handling that will be processed by the *MessageFormat* class. The most used settings, that are used by the *PropertyResourceBundles*:
+
+# NLS_MESSAGEFORMAT_VAR
+# NLS_ENCODING=UNICODE
+
+The input parameter value, that must be part of the message, is indexed from 0 and formatted in curly braces, for example {0}.
+The single quote must be redoubled from **'**  to **''**.
+
+The example of the Messages_en_US.properties file:
+
+# NLS_MESSAGEFORMAT_VAR
+# NLS_ENCODING=UNICODE
+#
+# com.ibm.streamsx.my_toolkit.i18n      MSG001 - MSG199
+#
+THE_ERROR_MESSAGE_EXAMPLE=MSG001E The application stopped on following ''{0}'' input parameter.
