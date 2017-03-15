@@ -1,5 +1,3 @@
-# Under construction !!!!
-
 # The general description
 The IBM Streams supports a concept that provides globalized messages with unique message IDs. 
 Each toolkit can use this concept to implement it's own set of messages. The messages are collected in resource files in the toolkit file structure. 
