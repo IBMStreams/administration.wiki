@@ -1,7 +1,7 @@
 # Under construction !!!!
 
 # The general description
-The IBM Streams supports a concept, that provides globalized messages with unique message IDs. 
+The IBM Streams supports a concept that provides globalized messages with unique message IDs. 
 Each toolkit can use this concept to implement it's own set of messages. The messages are collected in resource files in the toolkit file structure. 
 There are 2 kinds of resources:
 *  **XLF resources** - You can use this message interface in SPL, perl and C/C++ code
@@ -172,3 +172,11 @@ You find the details in the example, how to format the message and how to handle
 
 You find the detailed description in Java tutorial:
 http://docs.oracle.com/javase/tutorial/i18n/
+
+# How to get the message ID range
+If you need additional messages for an existing project that uses resource bundles, then open an issue with request for the message ID range.
+The project committer will provide you the information about the range that the project specifies.
+
+The CDISTxxxx message ID range is reserved for toolkits that are part of the IBM Streams product. The committer, who supports the product deliveries, is responsible for the translation of the CDISTxxxx messages.
+
+If you have new toolkit project and you are going to use the resource bundles for globalizing then specify you own unique message ID range. Once the project should be a part of the IBM Streams product then the messages ID must be adjusted for product requirements.
