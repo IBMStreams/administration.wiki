@@ -4,23 +4,23 @@
 The IBM Streams supports a concept that provides globalized messages with unique message IDs. 
 Each toolkit can use this concept to implement it's own set of messages. The messages are collected in resource files in the toolkit file structure. 
 There are 2 kinds of resources:
-*  **XLF resources** - You can use this message interface in SPL, perl and C/C++ code
+*  **XLF resources** - You can use this message interface in SPL, Perl, and C/C++ code
 *  **.properties resources** - You can use this message interface in java code
 
-You can load and format string resources for different locales using the tools that are provided with IBM Streams.
+You can load and format string resources for different locales by using the tools that are provided with IBM Streams.
 
 # What is the message
 The messages are present at different outputs of IBM Streams, for example in Streams Console or Streams Studio. But not each message is the part of the resource specification for globalizing. 
 The application trace is an example of the messages that does not need the resource specification. 
 
 The messages are addressed to application users and administrators. 
-The application LOGs for operation teams, the help pages or the compiler outputs in Streams Studio are the examples of messages that must be defined in the resource files.
+The application LOGs for operation teams, the help pages, or the compiler outputs in Streams Studio are the examples of messages that must be defined in the resource files.
 
 #  The message specification and the IDs
 The message ID is the unique identifier that is a global resource in the IBM Streams application. 
-The format of the message IDs are described in IBM Knowledge Center: https://www.ibm.com/support/knowledgecenter/SSCRJU_4.2.0/com.ibm.streams.msg.doc/doc/rnamingmessageids.html
+The format of the message IDs is described in IBM Knowledge Center: https://www.ibm.com/support/knowledgecenter/SSCRJU_4.2.0/com.ibm.streams.msg.doc/doc/rnamingmessageids.html
 
-Each message specification has a text identifier with a toolkit specific prefix, for example *NETWORK_*. The identifier is the value of the **extraData** attribute in the XLF file and it is the **key** of the property in the java resource property file. 
+Each message specification has a text identifier with a toolkit-specific prefix, for example *NETWORK_*. The identifier is the value of the **extraData** attribute in the XLF file and it is the **key** of the property in the java resource property file. 
 
 A XLF example (NETWORK_):
 
@@ -36,7 +36,7 @@ A Java example (HBASE_):
 
 #  XLF resources
 Each resource file needs an entry in the info.xml file. One of them, usual the English, must have the default attribute.
-The XLF file must be located in the following sub-folder of the toolkit directory:
+The XLF file must be located in the following subfolder of the toolkit directory:
 
     <toolkit-directory>/impl/nl/<language>/
 
@@ -45,20 +45,20 @@ The different languages are separated by directories, for example:
     <toolkit-directory>/impl/nl/en_US/Resources.xlf
     <toolkit-directory>/impl/nl/es_ES/Resources.xlf
 
-The **spl-make-toolkit** tool uses references from the info.xml, to generate a header file (.h), a perl module (.pm) and a binary data file (.dat) from the resource files.
+The **spl-make-toolkit** tool uses references from the info.xml to generate a header file (.h), a Perl module (.pm) and a binary data file (.dat) from the resource files.
 
 The binary data file is located in directory:
 
     <toolkit-directory>/impl/nl/
 
-The perl module and the header file are located in directory:
+The Perl module and the header file are located in directory:
 
     <toolkit-directory>/impl/nl/include
 
 The details are described in IBM Knowledge Center:
 https://www.ibm.com/support/knowledgecenter/en/SSCRJU_4.2.0/com.ibm.streams.dev.doc/doc/creatingatoolkitforglobalization.html
 
-An example of the message implementation is the *Localization* sample, that is installed in the
+An example of the message implementation is the *Localization* sample that is installed in the
     $STREAMS_INSTALL/samples/spl/features/Localization
 directory
 
@@ -74,13 +74,13 @@ The different languages are separated by file name decoration, for example:
     <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_en_US.properties
     <toolkit-directory>/impl/java/src/com/ibm/streamsx/<toolkit-name>/Messages_es_ES.properties
 
-The properties file must specify the message format handling that will be processed by the *MessageFormat* class. The most used settings for NLS are:
+The properties file must specify the message format handling that is processed by the *MessageFormat* class. The most used settings for NLS are:
 
     # NLS_MESSAGEFORMAT_VAR
     # NLS_ENCODING=UNICODE
 
-The input parameter value, that must be part of the message, is indexed from 0 and formatted in curly braces, for example {0}.
-The single quote must be redoubled from a single quote **'**  to 2 single quotes **''**.
+The input parameter value that must be a part of the message, is indexed from 0 and formatted in curly braces, for example {0}.
+The single quote must be redoubled from a single quote **'**  to two single quotes **''**.
 
 The example of the Messages_en_US.properties file:
 
@@ -93,8 +93,8 @@ The example of the Messages_en_US.properties file:
     THE_INFO_MESSAGE_EXAMPLE=MSG002I The application finished successful.
 
 # How to fetch the message
-The **XLF** resources supports SPL, perl and C/C++ interfaces.
-The **.properties** resources support java interface. If you need the same message in SPL and in java then you must specify the message twice by using the same message text.
+The **XLF** resources support SPL, Perl and C/C++ interfaces.
+The **.properties** resources support java interface. If you need the same message in SPL and in java, then you must specify the message twice by using the same message text.
 
 ## XLF resources
 The APIs:
@@ -118,13 +118,13 @@ The APIs:
         #define MESSAGE_IDENTIFIER_FROM_EXTRA_DATA_Z(p0, p1) \
          (::SPL::FormattableMessage2<typeof(p0),typeof(p1)>(<toolkit-name>, <resource-name>, <path-to-xlf>, <message-id>,<default-text>, true, p0, p1))
 
-    An example for *NetworkResources* bundle and NETWORK_LESS_FIELDS_IN_RECORD message in the streamsx.network toolkit::
+    An example for *NetworkResources* bundle and NETWORK_LESS_FIELDS_IN_RECORD message in the streamsx.network toolkit:
      
         #include "NetworkResources.h"
         ...
         SPLAPPLOG(L_ERROR, NETWORK_LESS_FIELDS_IN_RECORD(lineTokens.size(), MIN_BLOCKSFILE_FIELD_COUNT, line), IP_SPATIAL);
 
- * Perl generates set of sub-functions
+ * Perl generates set of subfunctions
 
         sub <PREFIX>_THE_MESSAGE_IDENTIFIER_FROM_EXTRA_DATA_X()
         {
@@ -174,9 +174,9 @@ You find the detailed description in Java tutorial:
 http://docs.oracle.com/javase/tutorial/i18n/
 
 # How to get the message ID range
-If you need additional messages for an existing project that uses resource bundles, then open an issue with request for the message ID range.
-The project committer will provide you the information about the range that the project specifies.
+If you need more messages for an existing project that uses resource bundles, then open an issue with request for the message ID range.
+The project committer provides you the information about the range that the project specifies.
 
 The CDISTxxxx message ID range is reserved for toolkits that are part of the IBM Streams product. The committer, who supports the product deliveries, is responsible for the translation of the CDISTxxxx messages.
 
-If you have new toolkit project and you are going to use the resource bundles for globalizing then specify you own unique message ID range. Once the project should be a part of the IBM Streams product then the messages ID must be adjusted for product requirements.
+If you have new toolkit project and you are going to use the resource bundles for globalizing, then specify you own unique message ID range. Once the project should be a part of the IBM Streams product then the messages ID must be adjusted for product requirements.
