@@ -1,20 +1,20 @@
-# The general description
-The IBM Streams supports a concept that provides globalized messages with unique message IDs. 
-Each toolkit can use this concept to implement it's own set of messages. The messages are collected in resource files in the toolkit file structure. 
+# Overview
+IBM Streams supports globalized messages with unique message IDs. 
+Each toolkit can implement it's own set of messages. The messages are collected in resource files in the toolkit file structure. 
 There are 2 kinds of resources:
 *  **XLF resources** - You can use this message interface in SPL, Perl, and C/C++ code
 *  **.properties resources** - You can use this message interface in java code
 
 You can load and format string resources for different locales by using the tools that are provided with IBM Streams.
 
-# What is the message
+# What is a message
 The messages are present at different outputs of IBM Streams, for example in Streams Console or Streams Studio. But not each message is the part of the resource specification for globalizing. 
 The application trace is an example of the messages that does not need the resource specification. 
 
 The messages are addressed to application users and administrators. 
-The application LOGs for operation teams, the help pages, or the compiler outputs in Streams Studio are the examples of messages that must be defined in the resource files.
+The application LOGs for operation teams, the help pages, or the compiler outputs in Streams Studio are examples of messages that must be defined in resource files.
 
-#  The message specification and the IDs
+#  Message specification and IDs
 The message ID is the unique identifier that is a global resource in the IBM Streams application. 
 The format of the message IDs is described in IBM Knowledge Center: https://www.ibm.com/support/knowledgecenter/SSCRJU_4.2.0/com.ibm.streams.msg.doc/doc/rnamingmessageids.html
 
@@ -33,7 +33,7 @@ A Java example (HBASE_):
     HBASE_DEL_CONSISTENT_REGION=CDIST2901E When in a consistent region ''{0}'' must be true for ''{1}'' 
 
 #  XLF resources
-Each resource file needs an entry in the info.xml file. One of them, usual the English, must have the default attribute.
+Each resource file needs an entry in the info.xml file. One of the resource files must have the default attribute. 
 The XLF file must be located in the following subfolder of the toolkit directory:
 
     <toolkit-directory>/impl/nl/<language>/
@@ -91,8 +91,8 @@ The example of the Messages_en_US.properties file:
     THE_INFO_MESSAGE_EXAMPLE=MSG002I The application finished successful.
 
 # How to fetch the message
-The **XLF** resources support SPL, Perl and C/C++ interfaces.
-The **.properties** resources support java interface. If you need the same message in SPL and in java, then you must specify the message twice by using the same message text.
+The **XLF** resources support SPL, Perl, and C/C++ interfaces.
+The **.properties** resources support the Java interface. If you need the same message in SPL and in Java, you must specify the message twice by using the same message text.
 
 ## XLF resources
 The APIs:
@@ -103,11 +103,11 @@ The APIs:
       rstring loadAndFormatResource(ToolkitName, BundleName, rstring resname)
       rstring loadAndFormatResource(ToolkitName, BundleName, rstring resname, rstring locale)
     
-  An abstract example of possible function call in the streamsx.network toolkit: 
+  This is an example of a potential function call in the streamsx.network toolkit: 
 
       mutable rstring text = loadAndFormatResource("com.ibm.streamsx.network", "NetworkResources", "CDIST0257E", { operatorName="AnOperator" });
 
- * C/C++ generates set of defines in the header:
+ * C/C++ generates a set of defines in the header:
     
         #define MESSAGE_IDENTIFIER_FROM_EXTRA_DATA_X \
          (::SPL::FormattableMessage0(<toolkit-name>, <resource-name>, <path-to-xlf>, <message-id>,<default-text>, true)
@@ -116,13 +116,13 @@ The APIs:
         #define MESSAGE_IDENTIFIER_FROM_EXTRA_DATA_Z(p0, p1) \
          (::SPL::FormattableMessage2<typeof(p0),typeof(p1)>(<toolkit-name>, <resource-name>, <path-to-xlf>, <message-id>,<default-text>, true, p0, p1))
 
-    An example for *NetworkResources* bundle and NETWORK_LESS_FIELDS_IN_RECORD message in the streamsx.network toolkit:
+    This is an example for *NetworkResources* bundle and NETWORK_LESS_FIELDS_IN_RECORD message in the streamsx.network toolkit:
      
         #include "NetworkResources.h"
         ...
         SPLAPPLOG(L_ERROR, NETWORK_LESS_FIELDS_IN_RECORD(lineTokens.size(), MIN_BLOCKSFILE_FIELD_COUNT, line), IP_SPATIAL);
 
- * Perl generates set of subfunctions
+ * Perl generates a set of subfunctions
 
         sub <PREFIX>_THE_MESSAGE_IDENTIFIER_FROM_EXTRA_DATA_X()
         {
@@ -141,40 +141,40 @@ The APIs:
         }
 
 
-    An example for *NetworkResources* bundle and NETWORK_NO_OUTPUT_PORTS message in the streamsx.network toolkit:
+    This is an example for the *NetworkResources* bundle and NETWORK_NO_OUTPUT_PORTS message in the streamsx.network toolkit:
 
         require NetworkResources;
         ...
         SPL::CodeGen::exit(NetworkResources::NETWORK_NO_OUTPUT_PORTS()) unless scalar(@outputPortList);
 
-You find the detailed description in IBM Knowledge Center:
+A detailed description is in IBM Knowledge Center:
 https://www.ibm.com/support/knowledgecenter/en/SSCRJU_4.2.0/com.ibm.streams.dev.doc/doc/globalizationsample.html
 ## Java resources
 The major steps are:
- * specify the bundle by call of the **getBundle()**:
+ * specify the bundle by calling the **getBundle()**:
 
         // <classpath=com.ibm.streamsx.messaging.i18n>.<bundle=CommonMessages>
         private static final String BUNDLE_NAME = "com.ibm.streamsx.messaging.i18n.CommonMessages";
         private static final ResourceBundle RESOURCE_BUNDLE = ResourceBundle
          	.getBundle(BUNDLE_NAME);
 
- * get the message by call of the **getString()**:
+ * get the message by calling the **getString()**:
 
         // key: message property key
         String msg =  RESOURCE_BUNDLE.getString(key);
 
-An example of the Messages class that uses the ResourceBundle class to fetch the message text is implemented in streamsx.messaging toolkit:
+An example of the Messages class that uses the ResourceBundle class to fetch the message text is implemented in the streamsx.messaging toolkit:
 https://github.com/IBMStreams/streamsx.messaging/blob/master/com.ibm.streamsx.messaging/impl/java/src/com/ibm/streamsx/messaging/i18n/Messages.java
 
-You find the details in the example, how to format the message and how to handle message parameters.
+The example shows how to format the message and how to handle message parameters.
 
-You find the detailed description in Java tutorial:
+For a detailed description, go to the Java tutorial:
 http://docs.oracle.com/javase/tutorial/i18n/
 
 # How to get the message ID range
-If you need more messages for an existing project that uses resource bundles, then open an issue with request for the message ID range.
-The project committer provides you the information about the range that the project specifies.
+If you need more messages for an existing project that uses resource bundles, open an issue with request for the message ID range.
+The project committer provides the information about the range that the project specifies.
 
 The CDISTxxxx message ID range is reserved for toolkits that are part of the IBM Streams product. The committer, who supports the product deliveries, is responsible for the translation of the CDISTxxxx messages.
 
-If you have new toolkit project and you are going to use the resource bundles for globalizing, then specify you own unique message ID range. Once the project should be a part of the IBM Streams product then the messages ID must be adjusted for product requirements.
+If you have a new toolkit project and you are going to use the resource bundles for globalization, specify your own unique message ID range. Before the project can become part of the IBM Streams product, the message IDs must be changed to match the product requirements.
