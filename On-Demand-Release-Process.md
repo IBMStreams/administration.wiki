@@ -1,4 +1,4 @@
-* Guidelines for Toolkit on-demand release process.
+**Guidelines for Toolkit on-demand release process**
 
 A release is published upon request.  To submit a request, please open an issue with the following information:
 
@@ -22,7 +22,7 @@ When a release is ready, we will:
 * Publish the release
 * Update SPLDoc with latest if APIs has been changed or updated.
 
-** Building a toolkit release
+**Building a toolkit release**
 
 When making a release for a toolkit, the release should include the following:
 * Tagging of source code with release version
