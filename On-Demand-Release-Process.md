@@ -23,6 +23,7 @@ When a release is ready, we will:
 * Update SPLDoc with latest if APIs has been changed or updated.
 
 ** Building a toolkit release
+
 When making a release for a toolkit, the release should include the following:
 * Tagging of source code with release version
 * Source Zip for the release
