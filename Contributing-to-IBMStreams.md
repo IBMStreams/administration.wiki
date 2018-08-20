@@ -1,4 +1,4 @@
-###I'd like to propose a new toolkit
+### I'd like to propose a new toolkit
 
 The process is outlined [process.md](https://github.com/IBMStreams/administration/blob/master/process.md) in the toolkit repository.  In short, propose your toolkit in [in an issue](https://github.com/IBMStreams/administration/issues/new) in the toolkit repository.  Try to give enough information to evaluate the proposed toolkit.  The discussion will happen there.
 
@@ -12,9 +12,9 @@ Go ahead!  If it's a change that you think requires discussion, please create an
 
 ### I have a sample I want to share
 
-Small sample applications go to the [samples](https://github.com/IBMStreams/samples) repository.   If you have a sample to contribute, fork the sample repository, add your sample, and issue a pull request.  If you are not sure whether your application should go into samples or not, open an issue in the administration repository. 
+Small sample applications go to the [samples](https://github.com/IBMStreams/samples) repository.   If you have a small sample to contribute, the [Streams samples repository has instructions](https://github.com/IBMStreams/samples/wiki/Adding-a-sample-to-the-catalog-and-repo).  If you are not sure whether your application should go into samples or not, open an issue in the administration repository. 
 
-### I have an demo I want to share
+### I have a demo I want to share
 
 Need to resolve [issue #36](https://github.com/IBMStreams/toolkits/issues/36) to answer this.
 
