@@ -8,13 +8,13 @@ Supporting these different types of toolkit releases requires proper management 
 
 **Major toolkit release:**
 
-A major toolkit release is targeting new IBM Streams release, it is recommended to use “Master” branch as the active branch for such release.
+A major toolkit release is targeting new IBM Streams release, it is recommended to use “develop” branch as the active branch for such release.
 
 On Release:
 * Toolkit owner makes a toolkit release from this branch on Github.
 * Toolkit committee decides if a maintenance branch is needed via voting, then create a maintenance branch. This maintenance branch should be named in the format of major.minor.x_m based on the toolkit version at release, for example, the version of the toolkit at release is 3.0.0, then 3.0.x_m will be the name of the new maintenance branch.
 * If a maintenance branch is created, document what version of IBM Streams this maintenance branch is targeting for, I.e 3.0.x_m maintenance branch is targeting IBM Streams release 4.1.x
-* Bump up the third identifier of the toolkit version in Master branch with a far enough number to differentiate between active and maintenance branch as the active branch will be used for future major toolkit release. For example if the toolkit version on release is 3.0.0, then bump the version of toolkit in active branch to 3.0.100
+* Bump up the third identifier of the toolkit version in `develop` branch with a far enough number to differentiate between active and maintenance branch as the active branch will be used for future major toolkit release. For example if the toolkit version on release is 3.0.0, then bump the version of toolkit in active branch to 3.0.100
 
 
 **Maintenance toolkit release:**
@@ -26,7 +26,7 @@ A maintenance toolkit release may not be required if there are not any bug fixes
 On Release:
 * Make sure the 3rd identifier is incremented only once even there are multiple changes.
 * Make a release on github
-* Bring the changes to relevant branches, such as master branch.
+* Bring the changes to relevant branches, such as `develop` branch.
 * Toolkit committee decides if a maintenance branch for the current release of toolkit is needed via voting.
 
 **Feature toolkit release:**
@@ -37,6 +37,6 @@ A feature toolkit release may be result of special feature requests targeting a 
 
 On Release:
 * Make a github release from this active/feature branch.
-* Deliver the new features made for this branch to relevant branches, I.e Master branch, and bump up the second digit of toolkit version in the destination branch with a large number to distinguish from toolkit version in this branch, it is recommended to increment second digit by 10. 
+* Deliver the new features made for this branch to relevant branches, I.e `develop` branch, and bump up the second digit of toolkit version in the destination branch with a large number to distinguish from toolkit version in this branch, it is recommended to increment second digit by 10. 
 * Toolkit committee decides if a maintenance branch is needed with +1 vote and create the maintenance branch according to the release process described for “Major toolkit release”
 
