@@ -1,1 +1,0 @@
-![](https://github.com/siegenth/toolkits/blob/master/WalkThrough/gitUpdate.pdf?raw=true)
