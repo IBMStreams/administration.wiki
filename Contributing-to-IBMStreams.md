@@ -14,13 +14,6 @@ Go ahead!  If it's a change that you think requires discussion, please create an
 
 Small sample applications go to the [samples](https://github.com/IBMStreams/samples) repository.   If you have a small sample to contribute, the [Streams samples repository has instructions](https://github.com/IBMStreams/samples/wiki/Adding-a-sample-to-the-catalog-and-repo).  If you are not sure whether your application should go into samples or not, open an issue in the administration repository. 
 
-### I have a demo I want to share
-
-Need to resolve [issue #36](https://github.com/IBMStreams/toolkits/issues/36) to answer this.
-
-### What's the difference between a demo and a sample
-
-Need to resolve [issue #36](https://github.com/IBMStreams/toolkits/issues/36) to answer this.
 
 ### I have a utility that isn't a toolkit
 
